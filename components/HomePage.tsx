@@ -25,7 +25,6 @@ import Manifesto from './Manifesto';
 import ContactForm from './ContactForm';
 import Location from './Location';
 import Footer from './Footer';
-import SocialProof from './SocialProof';
 import ChatWidget from './ChatWidget';
 import { BlogSection } from './BlogSection';
 const SocioMario = lazy(() => import('./SocioMario'));
@@ -60,7 +59,7 @@ export default function HomePage() {
         <main>
           <Hero />
           <Partners paused={!!activeSocio} onOpenSocio={(id) => { window.location.hash = id === 1 ? '#/socio/mario-cervantes' : '#/socio/alejandro-arriaga'; }} />
-          <Stats /><LiveTicker /><CaseSuccess /><BentoGrid /><Services /><Manifesto /><SocialProof /><BlogSection /><ContactForm /><Location />
+          <Stats /><LiveTicker /><CaseSuccess /><BentoGrid /><Services /><Manifesto /><BlogSection /><ContactForm /><Location />
         </main>
         <Footer /><ChatWidget />
       </div>

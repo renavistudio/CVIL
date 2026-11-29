@@ -18,8 +18,8 @@ const cases: CaseStudy[] = [
         category: "Adeudos y litigios",
         title: "Cuentas bancarias necesarias para pagar la nómina",
         result: "Fondos disponibles",
-        stat: "Garantía sustituida en 72h",
-        description: "Una demanda de un proveedor derivó en el embargo de las cuentas operativas de la empresa. Se tramitó la sustitución de la garantía y, en ese expediente, los fondos quedaron disponibles en 72 horas para atender el pago de nómina.",
+        stat: "Garantía sustituida",
+        description: "Una demanda de un proveedor derivó en el embargo de las cuentas operativas de la empresa. Se tramitó la sustitución de la garantía y, en ese expediente, los fondos quedaron disponibles para atender el pago de nómina.",
         image: "/images/cases/caso_2_mercantil_v3.webp"
     },
     {

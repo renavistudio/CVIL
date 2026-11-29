@@ -2,7 +2,7 @@ import React from 'react';
 import { StatItem } from '../types';
 
 const stats: StatItem[] = [
-  { id: 1, value: "15+", label: "Años de experiencia profesional" },
+  { id: 1, value: "Zamora", label: "Oficina en La Luneta" },
   { id: 2, value: "Empresas", label: "Acuerdos, contratos y conflictos" },
   { id: 3, value: "Reserva", label: "En el manejo de tu información" },
 ];
