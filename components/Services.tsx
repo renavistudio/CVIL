@@ -73,18 +73,17 @@ const services: (ServiceItem & { image: string, tag: string, href?: string })[] 
     },
     {
         id: 5,
-        category: 'FISCAL',
-        title: "Asuntos fiscales y administrativos",
-        description: "Cuando llega un requerimiento, una multa o una resolución, revisamos su contenido, la fecha de notificación y las alternativas para responder.",
-        actionText: "Ver asuntos ante autoridades",
+        category: 'PENAL',
+        title: "Defensa y asesoría penal",
+        href: "/abogados-penalistas-zamora",
+        description: "Revisamos citatorios de la Fiscalía, investigaciones y acusaciones. Si ya tienes una audiencia, indícanos la fecha al contactarnos.",
+        actionText: "Ver asesoría penal",
         icon: Shield,
-        tag: "Autoridades",
+        tag: "Penal",
         image: "/images/office/IMG_0585.webp",
         details: [
-            "Atención de auditorías y requerimientos de información.",
-            "Revisión y preparación de recursos administrativos.",
-            "Representación ante el Tribunal Federal de Justicia Administrativa.",
-            "Revisión de multas, clausuras y créditos fiscales."
+            "Citatorios e investigaciones ante la Fiscalía.",
+            "Representación en audiencias penales."
         ]
     },
     {
@@ -140,7 +139,7 @@ const Services: React.FC = () => {
                         </div>
                     </div>
 
-                    <p className="text-gray-300 leading-relaxed max-w-2xl mb-8">También brindamos <a href="/abogados-penalistas-zamora" className="font-semibold text-white underline underline-offset-4 hover:text-gold">defensa y representación en asuntos penales</a>, así como asuntos civiles y familiares. Si tu caso no aparece aquí, cuéntanoslo.</p>
+                    <p className="text-gray-300 leading-relaxed max-w-2xl mb-8">Atendemos asuntos penales, corporativos y laborales. Elige el servicio que corresponde a tu caso.</p>
                     {/* Grid */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {services.map((service, idx) => (

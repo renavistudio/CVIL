@@ -417,7 +417,7 @@ export const PAGE_META = {
   '/': {
     type: 'home', title: 'Abogados en Zamora Michoacán | CVIL Abogados',
     h1: 'Abogados en Zamora Michoacán',
-    description: '¿Necesitas hablar con un abogado en Zamora? En CVIL atendemos a personas, familias y empresas. Agenda una consulta en nuestra oficina de La Luneta.',
+    description: 'Abogados en Zamora, Michoacán. En CVIL atendemos asuntos penales, corporativos y laborales. Agenda una consulta en nuestra oficina de La Luneta.',
   },
   '/blog': {
     type: 'blog', title: 'Guías legales para empresas en Zamora | CVIL Abogados',
@@ -475,7 +475,7 @@ const PARTNER_PROFILES = {
     name: 'Lic. Alejandro Arriaga Bastida',
     jobTitle: 'Socio fundador · Empresas, contratos y litigio',
     image: '/images/dsc/DSC_6058_opt.webp',
-    knowsAbout: ['Derecho corporativo', 'Contratos mercantiles', 'Derecho civil y mercantil', 'Derecho familiar', 'Cobro de adeudos y pagarés'],
+    knowsAbout: ['Derecho corporativo', 'Contratos mercantiles', 'Derecho civil y mercantil', 'Cobro de adeudos y pagarés'],
     alumniOf: ['Poder Judicial del Estado de Guanajuato', 'Universidad UNIVER'],
     credential: '11122194',
   },
@@ -493,9 +493,9 @@ export function getStructuredData(pathname) {
   const organization = {
     '@type': 'LegalService', '@id': organizationId, name: SITE.name, url: SITE.url + '/',
     alternateName: ['CVIL Abogados', 'CVIL Abogados Corporativos', 'Firma CVIL Zamora'],
-    knowsAbout: ['Derecho corporativo', 'Derecho civil', 'Derecho familiar', 'Derecho mercantil', 'Derecho laboral', 'Derecho penal', 'Defensa penal', 'Juicios orales', 'Contratos mercantiles', 'Propiedad intelectual', 'Derecho fiscal', 'Derecho administrativo'],
+    knowsAbout: ['Derecho penal', 'Derecho corporativo', 'Derecho laboral'],
     telephone: SITE.phones, email: 'contacto@cvilabogados.mx',
-    description: 'Firma jurídica para personas, familias y empresas. Oficina en Zamora, Michoacán, y atención de asuntos en todo México.',
+    description: 'Despacho de derecho penal, corporativo y laboral. Oficina en Zamora, Michoacán, y atención de asuntos en todo México.',
     logo: `${SITE.url}/images/CVIL%20Logo.webp`, image: `${SITE.url}/images/og-image.webp`,
     address: { '@type': 'PostalAddress', streetAddress: 'Calle Suiza 721, Piso 3, Col. La Luneta', addressLocality: 'Zamora de Hidalgo', addressRegion: 'Michoacán', postalCode: '59689', addressCountry: 'MX' },
     geo: { '@type': 'GeoCoordinates', latitude: 19.9757124, longitude: -102.289546 },

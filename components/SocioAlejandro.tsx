@@ -25,7 +25,7 @@ const SocioAlejandro: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                             <p className="text-gold font-semibold uppercase tracking-widest text-sm mb-6">Socio fundador · Empresas, contratos y litigio</p>
                             <div className="prose prose-lg text-charcoal/80 font-light">
                                 <p className="mb-4">Alejandro Arriaga Bastida es socio fundador de CVIL. Asesora a empresas y personas en contratos, acuerdos y controversias civiles y mercantiles. Su trabajo combina la negociación con la representación ante tribunales.</p>
-                                <p className="mb-4">Cuenta con experiencia en la coordinación jurídica de empresas de los sectores agroindustrial y comercial. Atiende decisiones sobre patrimonio, cobro de adeudos y cumplimiento de obligaciones, además de asuntos familiares.</p>
+                                <p className="mb-4">Cuenta con experiencia en la coordinación jurídica de empresas de los sectores agroindustrial y comercial. Asesora sobre patrimonio empresarial, cobro de adeudos y cumplimiento de contratos.</p>
                                 <p>Antes de recomendar una acción, revisa los documentos, las pruebas y las posibilidades de llevarla a cabo. La consulta busca que el cliente conozca los riesgos, los costos que deben considerarse y los pasos siguientes.</p>
                             </div>
                         </div>
@@ -73,7 +73,6 @@ const SocioAlejandro: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                 <li>Redacción y revisión de contratos</li>
                                 <li>Controversias civiles y mercantiles</li>
                                 <li>Representación en juicio y audiencias</li>
-                                <li>Asuntos de derecho familiar</li>
                                 <li>Juicios de amparo</li>
                                 <li>Cobro de adeudos</li>
                                 <li>Documentación de garantías</li>

@@ -193,7 +193,6 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                     >
                                         <option value="">Elige un asunto (opcional)</option>
                                         <option value="Necesito orientación">Necesito orientación</option>
-                                        <option value="Asunto civil o familiar">Asunto civil o familiar</option>
                                         <option value="Contratos y acuerdos comerciales">Contratos y acuerdos comerciales</option>
                                         <option value="Empresa, socios y asambleas">Empresa, socios y asambleas</option>
                                         <option value="Pago de un adeudo o pagaré">Pago de un adeudo o pagaré</option>

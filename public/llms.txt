@@ -1,6 +1,6 @@
 # CVIL Abogados
 
-> Despacho jurídico para personas, familias y empresas. Oficina en Zamora de Hidalgo, Michoacán, México; atención de asuntos en todo México.
+> Despacho de derecho penal, corporativo y laboral. Oficina en Zamora de Hidalgo, Michoacán, México; atención de asuntos en todo México.
 
 ## Contacto y ubicación
 - Sitio oficial en español: https://cvilabogados.mx/
