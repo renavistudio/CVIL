@@ -417,7 +417,7 @@ export const PAGE_META = {
   '/': {
     type: 'home', title: 'Abogados en Zamora Michoacán | CVIL Abogados',
     h1: 'Abogados en Zamora Michoacán',
-    description: '¿Busca un abogado en Zamora, Mich? Despacho legal corporativo CVIL: defensa patronal, contratos, acuerdos de socios y cobranza de pagarés. Cita directa.',
+    description: '¿Necesitas hablar con un abogado en Zamora? En CVIL atendemos a personas, familias y empresas. Agenda una consulta en nuestra oficina de La Luneta.',
   },
   '/blog': {
     type: 'blog', title: 'Guías legales para empresas en Zamora | CVIL Abogados',

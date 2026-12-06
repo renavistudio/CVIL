@@ -4,6 +4,14 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import ChatWidget from './ChatWidget';
 
+const contactLabels: Record<string, string> = {
+  'abogados-corporativos-zamora': 'Consultar por un asunto entre socios',
+  'derecho-corporativo-zamora': 'Agendar revisión de contrato',
+  'abogados-laborales-zamora': 'Consultar por un asunto laboral de mi empresa',
+  'abogados-mercantiles-zamora': 'Consultar por un adeudo o pagaré',
+  'abogados-penalistas-zamora': 'Consultar por un asunto penal',
+};
+
 export default function PracticePage({ slug }: { slug: string }) {
   const practice = PRACTICE_PAGES.find((item) => item.slug === slug)!;
   const guides = BLOG_ARTICLES.filter((item) => practice.guides.includes(item.slug));
@@ -22,7 +30,7 @@ export default function PracticePage({ slug }: { slug: string }) {
               <p className="text-lg md:text-xl text-charcoal mb-6">{practice.subtitle}</p>
               <p className="text-base text-charcoal leading-relaxed mb-8">{practice.p1}</p>
               <div className="flex flex-wrap gap-4">
-                <a href={`https://wa.me/524432735543?text=${encodeURIComponent(`Hola, quiero consultar sobre ${practice.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold text-white text-xs font-bold uppercase tracking-widest rounded-sm">Consultar mi asunto</a>
+                <a href={`https://wa.me/524432735543?text=${encodeURIComponent(`Hola, quiero consultar sobre ${practice.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold text-white text-xs font-bold uppercase tracking-widest rounded-sm">{contactLabels[slug] ?? 'Consultar mi asunto'}</a>
                 <a href="tel:+524432735543" className="px-8 py-4 border border-obsidian text-xs font-bold uppercase tracking-widest rounded-sm">Llamar: 443 273 5543</a>
               </div>
             </div>

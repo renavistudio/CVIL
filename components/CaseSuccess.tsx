@@ -70,6 +70,8 @@ const CaseSuccess: React.FC = () => {
                                 <div className="h-48 overflow-hidden relative">
                                     <img loading="lazy" decoding="async" width="800" height="600"
                                         src={c.image}
+                                        srcSet={c.id <= 2 ? `${c.image.replace(".webp", "-800.webp")} 800w, ${c.image} ${c.id === 1 ? 1264 : 2528}w` : undefined}
+                                        sizes="(min-width: 1280px) 576px, (min-width: 768px) 46vw, 90vw"
                                         alt={c.title}
                                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                     />

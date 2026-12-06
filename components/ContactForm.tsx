@@ -8,7 +8,7 @@ interface ContactFormProps {
 const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
-    const [matter, setMatter] = useState('Contratos y acuerdos comerciales');
+    const [matter, setMatter] = useState('');
     const [message, setMessage] = useState('');
 
     const [errors, setErrors] = useState<{ name?: string; phone?: string;  }>({});
@@ -20,12 +20,10 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
         const newErrors: { name?: string; phone?: string } = {};
 
         const nameTrimmed = name.trim();
-        const nameRegex = /^[\p{L}\p{M}\s.'’\-]{3,60}$/u;
+        const nameRegex = /^[\p{L}\p{M}\s.'’\-]{1,60}$/u;
 
         if (!nameTrimmed) {
-            newErrors.name = 'Escribe tu nombre completo.';
-        } else if (nameTrimmed.length < 3) {
-            newErrors.name = 'Escribe al menos 3 caracteres en el nombre.';
+            newErrors.name = 'Escribe tu nombre.';
         } else if (!nameRegex.test(nameTrimmed)) {
             newErrors.name = 'Revisa el nombre: usa letras y la puntuación que corresponda.';
         }
@@ -33,9 +31,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
         const cleanPhone = phone.replace(/\D/g, '');
         const invalidPhones = ['0000000000', '1111111111', '1234567890', '9999999999', '8888888888', '5555555555', '1231231234'];
 
-        if (!phone.trim()) {
-            newErrors.phone = 'Escribe un teléfono de contacto.';
-        } else if (cleanPhone.length < 10) {
+        if (phone.trim() && cleanPhone.length < 10) {
             newErrors.phone = 'Revisa el teléfono e incluye al menos 10 dígitos.';
         } else if (cleanPhone.length > 13) {
             newErrors.phone = 'Revisa la longitud del teléfono.';
@@ -64,8 +60,8 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
         const english = window.location.pathname.startsWith('/en');
         const selectedMatter = english ? (document.getElementById('service') as HTMLSelectElement)?.selectedOptions[0]?.text || matter : matter;
         const waMessage = english
-            ? `Hello, my name is ${name.trim()}. I would like to schedule a consultation about *${selectedMatter}*.\n\nContact phone: ${phone.trim()}${message.trim() ? `\nCase summary: ${message.trim()}` : ''}`
-            : `Hola, mi nombre es ${name.trim()}. Vi su página web y los contacto para solicitar una consulta sobre *${matter}*.\n\nTeléfono de contacto: ${phone.trim()}${message.trim() ? `\nResumen del caso: ${message.trim()}` : ''}`;
+            ? `Hello, my name is ${name.trim()}. I would like to schedule a consultation${matter ? ` about *${selectedMatter}*` : ''}.${phone.trim() ? `\nAlternative phone: ${phone.trim()}` : ''}${message.trim() ? `\nCase summary: ${message.trim()}` : ''}`
+            : `Hola, mi nombre es ${name.trim()}. Vi su página web y los contacto para solicitar una consulta${matter ? ` sobre *${matter}*` : ''}.${phone.trim() ? `\nTeléfono alternativo: ${phone.trim()}` : ''}${message.trim() ? `\nResumen del caso: ${message.trim()}` : ''}`;
         const waUrl = `https://wa.me/524432735543?text=${encodeURIComponent(waMessage)}`;
 
         window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -134,12 +130,12 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                 {/* Name field */}
                                 <div className="group relative">
                                     <label htmlFor="contact-name" className="block text-[11px] font-bold text-charcoal uppercase tracking-wider mb-2">
-                                        Nombre completo <span className="text-gold">*</span>
+                                        Nombre <span className="text-gold">*</span>
                                     </label>
                                     <input
                                         id="contact-name"
                                         name="name"
-                                        autoComplete="name"
+                                        autoComplete="given-name"
                                         type="text"
                                         value={name}
                                         onChange={(e) => {
@@ -147,7 +143,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                             if (errors.name) setErrors(prev => ({ ...prev, name: undefined }));
                                         }}
                                         className={`w-full bg-white border ${errors.name ? 'border-red-500 focus:border-red-600' : 'border-gray-300 focus:border-obsidian'} px-4 py-3 text-obsidian text-sm focus:outline-none transition-colors rounded-sm shadow-sm`}
-                                        placeholder="Tu nombre y apellidos"
+                                        placeholder="Tu nombre"
                                     />
                                     {errors.name && (
                                         <p className="flex items-center text-xs text-red-600 font-medium mt-1.5 animate-fade-in">
@@ -160,7 +156,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                 {/* Phone field */}
                                 <div className="group relative">
                                     <label htmlFor="contact-phone" className="block text-[11px] font-bold text-charcoal uppercase tracking-wider mb-2">
-                                        Teléfono / WhatsApp <span className="text-gold">*</span>
+                                        Teléfono alternativo (opcional)
                                     </label>
                                     <input
                                         id="contact-phone"
@@ -195,6 +191,9 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                         onChange={(e) => setMatter(e.target.value)}
                                         className="appearance-none w-full bg-white border border-gray-300 px-4 py-3 pr-10 text-obsidian text-sm focus:outline-none focus:border-obsidian transition-colors rounded-sm shadow-sm"
                                     >
+                                        <option value="">Elige un asunto (opcional)</option>
+                                        <option value="Necesito orientación">Necesito orientación</option>
+                                        <option value="Asunto civil o familiar">Asunto civil o familiar</option>
                                         <option value="Contratos y acuerdos comerciales">Contratos y acuerdos comerciales</option>
                                         <option value="Empresa, socios y asambleas">Empresa, socios y asambleas</option>
                                         <option value="Pago de un adeudo o pagaré">Pago de un adeudo o pagaré</option>

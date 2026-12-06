@@ -198,9 +198,9 @@ try {
   await page.goto(origin+'/en',{waitUntil:'load'});
   await page.waitForFunction(()=>document.documentElement.dataset.seoReady==='true');
   await page.locator('#contact button[type="submit"]').click();
-  await page.getByText('Please enter your full name.').waitFor();
+  await page.getByText('Please enter your first name.').waitFor();
   await page.locator('#contact input[name="name"]').fill('Alex Smith');
-  await page.locator('#contact input[name="phone"]').fill('4432735543');
+  assert.equal(await page.locator('#service').inputValue(), '');
   await page.evaluate(()=>{window.__openedUrl='';window.open=(url)=>{window.__openedUrl=String(url);return null;};});
   await page.locator('#contact button[type="submit"]').click();
   await page.waitForFunction(()=>!!window.__openedUrl);
