@@ -81,6 +81,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                         <div className="absolute inset-0 z-0">
                             <img loading="lazy" decoding="async" width="800" height="600"
                                 src="/images/office/IMG_0559.webp"
+                                srcSet="/images/office/IMG_0559-480.webp 480w, /images/office/IMG_0559-800.webp 800w, /images/office/IMG_0559.webp 1600w" sizes="(min-width: 768px) 42vw, 100vw"
                                 alt="Pasillo de las oficinas de CVIL"
                                 className="w-full h-full object-cover opacity-30"
                             />
@@ -212,7 +213,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                             {/* Optional message */}
                             <div>
                                 <label htmlFor="contact-message" className="block text-[11px] font-bold text-charcoal uppercase tracking-wider mb-2">
-                                    ¿Qué está pasando? <span className="text-gray-400 font-normal">(opcional)</span>
+                                    ¿Qué está pasando? <span className="text-stone-ink font-normal">(opcional)</span>
                                 </label>
                                 <textarea
                                     id="contact-message"
@@ -250,7 +251,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                 <button
                                     type="submit"
                                     disabled={isSubmitting}
-                                    className="w-full px-12 bg-gold hover:bg-obsidian text-white text-xs font-bold uppercase tracking-widest py-5 transition-all duration-300 flex items-center justify-center space-x-4 shadow-md hover:shadow-xl rounded-sm"
+                                    className="w-full px-12 bg-gold hover:bg-obsidian text-obsidian hover:text-white text-xs font-bold uppercase tracking-widest py-5 transition-all duration-300 flex items-center justify-center space-x-4 shadow-md hover:shadow-xl rounded-sm"
                                 >
                                     <span>{isSubmitting ? 'Preparando mensaje...' : 'Continuar en WhatsApp'}</span>
                                     {!isSubmitting && <Phone className="w-3.5 h-3.5" />}
@@ -260,7 +261,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                                     Al continuar, se abrirá WhatsApp con los datos que escribiste. Consulta nuestro{' '}
                                     <a href="/aviso-de-privacidad" className="text-obsidian font-semibold underline hover:text-gold transition-colors inline">Aviso de Privacidad</a>.
                                     <br />
-                                    <span className="text-gray-400">En WhatsApp podrás revisar el mensaje antes de enviarlo.</span>
+                                    <span className="text-stone-ink">En WhatsApp podrás revisar el mensaje antes de enviarlo.</span>
                                 </p>
                             </div>
                         </form>

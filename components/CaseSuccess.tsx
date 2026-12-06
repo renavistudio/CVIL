@@ -3,7 +3,7 @@ import { m } from 'framer-motion';
 import { CaseStudy } from '../types';
 import { FileText, CheckCircle2, ArrowRight } from 'lucide-react';
 
-const cases: CaseStudy[] = [
+const cases: (CaseStudy & { imageWidth: number })[] = [
     {
         id: 1,
         category: "Socios y empresa",
@@ -11,7 +11,8 @@ const cases: CaseStudy[] = [
         result: "Operación restablecida",
         stat: "Asamblea validada",
         description: "Un conflicto entre socios impedía tomar decisiones y distribuir utilidades. El trabajo incluyó una asamblea y la revisión de los documentos de la sociedad para resolver la participación del socio involucrado. La empresa recuperó la continuidad de su operación.",
-        image: "/images/cases/caso_1_societario_v3.webp"
+        image: "/images/cases/caso_1_societario_v3.webp",
+        imageWidth: 1264
     },
     {
         id: 2,
@@ -20,7 +21,8 @@ const cases: CaseStudy[] = [
         result: "Fondos disponibles",
         stat: "Garantía sustituida",
         description: "Una demanda de un proveedor derivó en el embargo de las cuentas operativas de la empresa. Se tramitó la sustitución de la garantía y, en ese expediente, los fondos quedaron disponibles para atender el pago de nómina.",
-        image: "/images/cases/caso_2_mercantil_v3.webp"
+        image: "/images/cases/caso_2_mercantil_v3.webp",
+        imageWidth: 2528
     },
     {
         id: 3,
@@ -29,7 +31,8 @@ const cases: CaseStudy[] = [
         result: "Terminación documentada",
         stat: "Expediente laboral",
         description: "La empresa detectó que un directivo destinaba recursos a negocios personales. Se documentaron los hechos y se prepararon las actuaciones para terminar la relación laboral. En este asunto, la separación se atendió sin llegar a un juicio por despido.",
-        image: "/images/cases/caso_3_laboral_v3.webp"
+        image: "/images/cases/caso_3_laboral_v3.webp",
+        imageWidth: 1600
     },
     {
         id: 4,
@@ -38,7 +41,8 @@ const cases: CaseStudy[] = [
         result: "Marca recuperada",
         stat: "Procedimiento ante el IMPI",
         description: "Un exgerente había registrado a su nombre la marca que utilizaba la empresa. Se presentó un procedimiento de nulidad ante el IMPI con pruebas del uso previo y de las circunstancias del registro. En ese caso se recuperó la titularidad de la marca.",
-        image: "/images/cases/caso_4_propiedad_v3.webp"
+        image: "/images/cases/caso_4_propiedad_v3.webp",
+        imageWidth: 2528
     },
 ];
 
@@ -70,7 +74,7 @@ const CaseSuccess: React.FC = () => {
                                 <div className="h-48 overflow-hidden relative">
                                     <img loading="lazy" decoding="async" width="800" height="600"
                                         src={c.image}
-                                        srcSet={c.id <= 2 ? `${c.image.replace(".webp", "-800.webp")} 800w, ${c.image} ${c.id === 1 ? 1264 : 2528}w` : undefined}
+                                        srcSet={`${c.image.replace(".webp", "-600.webp")} 600w, ${c.image.replace(".webp", "-800.webp")} 800w, ${c.image} ${c.imageWidth}w`}
                                         sizes="(min-width: 1280px) 576px, (min-width: 768px) 46vw, 90vw"
                                         alt={c.title}
                                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -105,7 +109,7 @@ const CaseSuccess: React.FC = () => {
                 </div>
 
                 <div className="mt-12 text-center">
-                    <p className="text-xs text-stone italic max-w-2xl mx-auto">
+                    <p className="text-xs text-stone-ink italic max-w-2xl mx-auto">
                         Los resultados corresponden a asuntos concretos. Omitimos los datos de las partes por privacidad; cada nuevo caso depende de sus hechos y documentos.
                     </p>
                 </div>

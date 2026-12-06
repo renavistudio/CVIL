@@ -72,7 +72,7 @@ const Location: React.FC = () => {
                                     <MapPin className="w-5 h-5" strokeWidth={1.8} />
                                 </div>
                                 <div className="flex-1">
-                                    <h3 className="text-[11px] font-bold text-stone uppercase tracking-widest mb-1.5">
+                                    <h3 className="text-[11px] font-bold text-stone-ink uppercase tracking-widest mb-1.5">
                                         Dirección
                                     </h3>
                                     <p className="text-sm md:text-base font-serif text-obsidian leading-relaxed mb-3">
@@ -146,7 +146,7 @@ const Location: React.FC = () => {
                                 </div>
                                 <h3 className="text-white font-serif text-lg mb-1">CVIL Abogados Corporativos</h3>
                                 <p className="text-stone text-xs max-w-sm mb-4">C. Suiza 721-Piso 3, La Luneta, 59689 Zamora de Hidalgo, Mich.</p>
-                                <div className="flex items-center gap-2 text-xs text-[#B8860B]/80 font-medium">
+                                <div className="flex items-center gap-2 text-xs text-[#e8ca9d] font-medium">
                                     <span className="w-2 h-2 rounded-full bg-[#B8860B] animate-ping"></span>
                                     <span>Cargando ubicación...</span>
                                 </div>

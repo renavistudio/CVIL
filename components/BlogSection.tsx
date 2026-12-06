@@ -34,8 +34,8 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onOpenBlog }) => {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-gray-200 pb-6">
           <div className="max-w-2xl">
             <div className="flex items-center gap-2 mb-3">
-              <BookOpen className="w-4 h-4 text-[#B8860B]" />
-              <span className="text-xs font-bold tracking-[0.25em] text-[#B8860B] uppercase">
+              <BookOpen className="w-4 h-4 text-gold-ink" />
+              <span className="text-xs font-bold tracking-[0.25em] text-gold-ink uppercase">
                 Antes de dar el siguiente paso
               </span>
             </div>
@@ -78,15 +78,15 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onOpenBlog }) => {
 
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center gap-2 text-xs text-stone mb-2">
-                    <Clock className="w-3 h-3 text-[#B8860B]" />
+                  <div className="flex items-center gap-2 text-xs text-stone-ink mb-2">
+                    <Clock className="w-3 h-3 text-gold-ink" />
                     <span>{post.readTime}</span>
                   </div>
                   <a
                     href={`/blog/${post.slug}`}
                     className="block group/title"
                   >
-                    <h3 className="font-serif text-lg font-bold text-obsidian leading-snug group-hover:text-[#B8860B] transition-colors mb-3">
+                    <h3 className="font-serif text-lg font-bold text-obsidian leading-snug group-hover:text-gold-ink transition-colors mb-3">
                       {post.title}
                     </h3>
                   </a>
@@ -96,12 +96,12 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onOpenBlog }) => {
                 </div>
 
                 <div className="pt-4 border-t border-gray-100 flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-stone">CVIL Abogados</span>
+                  <span className="text-[11px] font-semibold text-stone-ink">CVIL Abogados</span>
                   <a
                     href={`/blog/${post.slug}`}
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:translate-x-1 transition-transform"
                   >
-                    Leer guía <ArrowRight className="w-3.5 h-3.5 text-[#B8860B]" />
+                    Leer guía <span className="sr-only">{post.title}</span><ArrowRight className="w-3.5 h-3.5 text-gold-ink" />
                   </a>
                 </div>
               </div>

@@ -11,8 +11,10 @@ const Logo: React.FC<LogoProps> = ({ className = "h-10", showText = true, light 
 
     return (
         <div className="flex flex-col items-center justify-center group leading-none">
-            <img width="800" height="600" 
-                src="/images/CVIL%20Logo.webp" 
+            <img width="438" height="303"
+                src="/images/CVIL%20Logo.webp"
+                srcSet="/images/CVIL%20Logo-96.webp 96w, /images/CVIL%20Logo-192.webp 192w, /images/CVIL%20Logo.webp 438w"
+                sizes="80px"
                 alt="CVIL Logo" 
                 className={`${className} w-auto object-contain transition-transform duration-300 group-hover:scale-105`} 
             />

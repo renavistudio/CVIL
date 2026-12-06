@@ -216,7 +216,7 @@ const Partners: React.FC<{ onOpenSocio?: (id: number) => void; paused?: boolean 
 
                     {/* Left side: Section Header / Intro (4 columns) */}
                     <div className="lg:col-span-4 flex flex-col justify-center pr-0 lg:pr-8">
-                        <span className="text-xs font-bold tracking-[0.25em] text-[#B8860B] uppercase mb-4 block">
+                        <span className="text-xs font-bold tracking-[0.25em] text-gold-ink uppercase mb-4 block">
                             Las personas detrás de CVIL
                         </span>
                         <h2 className="text-4xl lg:text-5xl font-serif text-obsidian leading-[1.1] mb-6">
@@ -228,20 +228,20 @@ const Partners: React.FC<{ onOpenSocio?: (id: number) => void; paused?: boolean 
                         <div className="mb-8 space-y-2.5 border-l-2 border-gold/40 pl-4">
                             <a
                                 href="/socios/mario-cervantes"
-                                className="block text-sm font-medium text-obsidian hover:text-[#B8860B] transition-colors"
+                                className="block text-sm font-medium text-obsidian hover:text-gold-ink transition-colors"
                             >
-                                Dr. Mario Enrique Cervantes Vieyra <span className="text-stone font-light">— Litigio y defensa penal</span>
+                                Dr. Mario Enrique Cervantes Vieyra <span className="text-stone-ink font-light">— Litigio y defensa penal</span>
                             </a>
                             <a
                                 href="/socios/alejandro-arriaga"
-                                className="block text-sm font-medium text-obsidian hover:text-[#B8860B] transition-colors"
+                                className="block text-sm font-medium text-obsidian hover:text-gold-ink transition-colors"
                             >
-                                Lic. Alejandro Arriaga Bastida <span className="text-stone font-light">— Empresas, contratos y litigio</span>
+                                Lic. Alejandro Arriaga Bastida <span className="text-stone-ink font-light">— Empresas, contratos y litigio</span>
                             </a>
                         </div>
 
                         {/* Custom Slider Navigation (Arrows & Dots) — desktop only */}
-                        <div className="hidden lg:flex items-center space-x-8 mt-4">
+                        <div className="hidden lg:flex flex-wrap items-center gap-x-4 gap-y-2 mt-4">
                             <div className="flex space-x-3">
                                 <button
                                     onClick={handlePrev}
@@ -259,44 +259,23 @@ const Partners: React.FC<{ onOpenSocio?: (id: number) => void; paused?: boolean 
                                 </button>
                             </div>
 
-                                                    {/* Advanced Sliding Pagination Track */}
-                            <div 
-                                className="relative flex items-center overflow-hidden mt-4"
-                                style={{ 
-                                    width: '60px', 
-                                    height: '24px',
-                                    maskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)',
-                                    WebkitMaskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)'
-                                }}
-                            >
-                                <m.div 
-                                    className="absolute flex items-center gap-1.5"
-                                    animate={{ x: (1 - currentIndex) * 14 + 4 }}
-                                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                                >
-                                    {partners.map((_, dotIdx) => {
-                                        const isActive = currentIndex === dotIdx;
-                                        return (
-                                            <m.button
-                                                key={dotIdx}
-                                                onClick={() => {
-                                                    resetDelay();
-                                                    setDirection(dotIdx > currentIndex ? 1 : -1);
-                                                    setCurrentIndex(dotIdx);
-                                                }}
-                                                layout
-                                                initial={false}
-                                                animate={{
-                                                    width: isActive ? 24 : 8,
-                                                    backgroundColor: isActive ? '#B8860B' : 'rgba(209, 213, 219, 0.8)'
-                                                }}
-                                                transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                                                className="h-2 rounded-full shrink-0 focus:outline-none"
-                                                aria-label={`Ver socio ${dotIdx + 1}`}
-                                            />
-                                        );
-                                    })}
-                                </m.div>
+                            <div className="flex flex-wrap items-center gap-0.5">
+                                {partners.map((_, index) => (
+                                    <button
+                                        key={index}
+                                        type="button"
+                                        aria-label={`Ver socio ${index + 1}`}
+                                        aria-current={index === currentIndex ? 'true' : undefined}
+                                        onClick={() => {
+                                            resetDelay();
+                                            setDirection(index > currentIndex ? 1 : -1);
+                                            setCurrentIndex(index);
+                                        }}
+                                        className="flex size-6 shrink-0 items-center justify-center rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-ink"
+                                    >
+                                        <span aria-hidden="true" className={`h-2 rounded-full transition-all ${index === currentIndex ? 'w-5 bg-gold' : 'w-2 bg-gray-400'}`} />
+                                    </button>
+                                ))}
                             </div>
                         </div>
                     </div>
@@ -361,6 +340,8 @@ const Partners: React.FC<{ onOpenSocio?: (id: number) => void; paused?: boolean 
                                 <div className="w-full sm:w-5/12 shrink-0 relative overflow-hidden" style={{ minHeight: '280px' }}>
                                     <img loading="lazy" decoding="async" width="800" height="600"
                                         src={currentPartner.image}
+                                        srcSet={currentPartner.image === "/images/dsc/DSC_6010_opt.webp" ? "/images/dsc/DSC_6010_opt-360.webp 360w, /images/dsc/DSC_6010_opt.webp 667w" : undefined}
+                                        sizes="(min-width: 1024px) 28vw, (min-width: 640px) 42vw, 100vw"
                                         alt={currentPartner.name}
                                         className="w-full h-full object-cover object-[center_top] sm:absolute sm:inset-0"
                                         style={{ minHeight: '280px' }}
@@ -372,7 +353,7 @@ const Partners: React.FC<{ onOpenSocio?: (id: number) => void; paused?: boolean 
                                     <h3 className="text-2xl md:text-3xl font-bold font-serif text-obsidian tracking-wide uppercase mb-1.5">
                                         {currentPartner.name}
                                     </h3>
-                                    <p className="text-[#B8860B] font-semibold text-xs uppercase tracking-wider mb-5">
+                                    <p className="text-gold-ink font-semibold text-xs uppercase tracking-wider mb-5">
                                         {currentPartner.role}
                                     </p>
                                     {currentPartner.description && (

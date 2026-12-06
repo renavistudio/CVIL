@@ -12,13 +12,13 @@ const Hero: React.FC = () => {
             <img src="/images/dsc/DSC_6061_opt.webp" width="800" height="600" alt="Socios fundadores de CVIL Abogados Corporativos" fetchPriority="high" className="w-full h-full object-cover object-top contrast-[1.05]" />
           </button>
           <div className="lg:order-1">
-            <p className="text-[10px] lg:text-xs uppercase tracking-[0.22em] text-gold font-semibold mb-3">Oficina en Zamora · Atención en todo México</p>
+            <p className="text-[10px] lg:text-xs uppercase tracking-[0.22em] text-gold-ink font-semibold mb-3">Oficina en Zamora · Atención en todo México</p>
             <h1 className="text-[2.45rem] leading-[1.06] sm:text-5xl lg:text-[4.6rem] lg:leading-[1.02] font-serif font-medium tracking-tight mb-4 text-obsidian">Abogados en Zamora Michoacán</h1>
-            <p className="text-2xl sm:text-3xl lg:text-[2.25rem] leading-tight font-serif font-normal tracking-tight text-charcoal/75 mb-5 lg:mb-7">Hablemos de <span className="italic text-stone font-light">tu asunto.</span></p>
+            <p className="text-2xl sm:text-3xl lg:text-[2.25rem] leading-tight font-serif font-normal tracking-tight text-charcoal/75 mb-5 lg:mb-7">Hablemos de <span className="italic text-stone-ink font-light">tu asunto.</span></p>
             <p className="text-base lg:text-xl text-charcoal/80 font-light leading-relaxed max-w-2xl">Si recibiste un citatorio penal, necesitas revisar un acuerdo de tu empresa o atender un conflicto laboral, podemos ayudarte. Cuéntanos qué ocurrió y si tienes una fecha próxima.</p>
             <div className="mt-8 lg:mt-12 flex flex-wrap gap-6 items-center">
-              <a href="https://wa.me/524432735543?text=Hola%2C%20me%20interesa%20agendar%20una%20consulta%20con%20CVIL%20Abogados." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-4 bg-gold text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-obsidian transition-colors shadow-lg w-full sm:w-auto">Agendar consulta por WhatsApp<ArrowRight className="w-4 h-4" /></a>
-              <span className="text-[10px] text-stone uppercase tracking-widest">443 273 5543 · WhatsApp</span>
+              <a href="https://wa.me/524432735543?text=Hola%2C%20me%20interesa%20agendar%20una%20consulta%20con%20CVIL%20Abogados." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-4 bg-gold text-obsidian hover:text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-obsidian transition-colors shadow-lg w-full sm:w-auto">Agendar consulta por WhatsApp<ArrowRight className="w-4 h-4" /></a>
+              <span className="text-[10px] text-stone-ink uppercase tracking-widest">443 273 5543 · WhatsApp</span>
             </div>
           </div>
         </div>

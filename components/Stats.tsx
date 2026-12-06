@@ -20,7 +20,7 @@ const Stats: React.FC = () => {
               <h3 className={`${stat.id === 2 ? "text-4xl lg:text-5xl" : "text-4xl lg:text-6xl"} font-serif font-bold text-obsidian leading-tight mb-4`}>
                 {stat.value}
               </h3>
-              <p className="leading-relaxed text-stone font-semibold tracking-widest uppercase text-xs">
+              <p className="leading-relaxed text-stone-ink font-semibold tracking-widest uppercase text-xs">
                 {stat.label}
               </p>
             </div>

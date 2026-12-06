@@ -15,6 +15,8 @@ export default {
         silver: '#e5e5e5',
         offwhite: '#f9f9f9',
         gold: '#B8860B',
+        'gold-ink': '#805d08',
+        'stone-ink': '#686868',
       },
       fontFamily: {
         sans: ['Inter', 'Inter Fallback', 'sans-serif'],

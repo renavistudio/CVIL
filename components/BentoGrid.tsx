@@ -42,7 +42,7 @@ const BentoGrid: React.FC = () => {
 
                     {/* Header */}
                     <div className="md:col-span-12 mb-8 text-center">
-                        <span className="text-xs font-bold tracking-[0.2em] text-stone uppercase mb-4 block">
+                        <span className="text-xs font-bold tracking-[0.2em] text-stone-ink uppercase mb-4 block">
                             Cómo empezamos
                         </span>
                         <h2 className="text-4xl md:text-5xl font-serif text-obsidian leading-tight">
@@ -58,6 +58,7 @@ const BentoGrid: React.FC = () => {
                         <div className="absolute inset-0">
                             <img loading="lazy" decoding="async" width="800" height="600"
                                 src="/images/office/IMG_0645.webp"
+                                srcSet="/images/office/IMG_0645-480.webp 480w, /images/office/IMG_0645-800.webp 800w, /images/office/IMG_0645.webp 1600w" sizes="(min-width: 768px) 66vw, 100vw"
                                 alt="Oficinas de CVIL"
                                 className="w-full h-full object-cover opacity-10 group-hover:opacity-20 transition-opacity duration-700"
                             />
@@ -89,6 +90,7 @@ const BentoGrid: React.FC = () => {
                         <div className="absolute inset-0">
                             <img loading="lazy" decoding="async" width="800" height="600"
                                 src="/images/office/IMG_0559.webp"
+                                srcSet="/images/office/IMG_0559-480.webp 480w, /images/office/IMG_0559-800.webp 800w, /images/office/IMG_0559.webp 1600w" sizes="(min-width: 768px) 33vw, 100vw"
                                 alt="Interior de las oficinas de CVIL"
                                 className="w-full h-full object-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-700"
                             />

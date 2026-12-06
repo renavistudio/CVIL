@@ -155,6 +155,8 @@ const Services: React.FC = () => {
                                 <div className="absolute inset-0">
                                     <img loading="lazy" decoding="async" width="800" height="600"
                                         src={service.image}
+                                        srcSet={service.image === "/images/office/IMG_0645.webp" ? "/images/office/IMG_0645-480.webp 480w, /images/office/IMG_0645-800.webp 800w, /images/office/IMG_0645.webp 1600w" : undefined}
+                                        sizes="(min-width: 1024px) 32vw, (min-width: 768px) 50vw, 100vw"
                                         alt={service.title}
                                         className="w-full h-full object-cover opacity-30 mix-blend-overlay group-hover:opacity-40 group-hover:scale-105 transition-all duration-700"
                                     />

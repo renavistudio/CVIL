@@ -19,7 +19,7 @@ const LiveTicker: React.FC = () => {
           <div key={`${item.id}-${idx}`} className="flex items-center space-x-3 opacity-90 hover:opacity-100 transition-opacity cursor-default group">
             <span className="w-1.5 h-1.5 rounded-full bg-obsidian shadow-[0_0_8px_rgba(5,5,5,0.3)]"></span>
             <span className="font-sans text-[14px] font-medium group-hover:text-obsidian transition-colors tracking-tight">{item.text}</span>
-            <span className="text-stone text-[10px] uppercase tracking-widest font-sans border-l border-gray-300 pl-3 group-hover:border-gray-400 transition-colors">{item.location}</span>
+            <span className="text-stone-ink text-[10px] uppercase tracking-widest font-sans border-l border-gray-300 pl-3 group-hover:border-gray-400 transition-colors">{item.location}</span>
           </div>
         ))}
       </div>
