@@ -334,7 +334,8 @@ export const PRACTICE_PAGES = [
       ]
     ],
     "guides": [
-      "como-cobrar-un-pagare-en-zamora-michoacan"
+      "como-cobrar-un-pagare-en-zamora-michoacan",
+      "denuncia-penal-por-deuda-o-conflicto-comercial-zamora"
     ],
     "related": [
       "derecho-corporativo-zamora",

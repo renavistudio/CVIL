@@ -40,9 +40,9 @@ const Manifesto: React.FC = () => {
             </p>
           </div>
           <div className="flex-1 p-6 border-l border-white/10 bg-white/[0.02] backdrop-blur-sm hover:bg-white/[0.05] transition-colors">
-            <h3 className="text-lg font-bold mb-4 text-white">Alcance y honorarios</h3>
+            <h3 className="text-lg font-bold mb-4 text-white">¿Cuánto cuesta la primera consulta?</h3>
             <p className="text-gray-400 text-sm font-light leading-relaxed">
-              Antes de contratar, revisamos contigo el servicio que necesitas, qué comprende y cómo se cobraría. Las condiciones deben quedar claras para ambas partes.
+              Al pedir tu cita, cuéntanos qué necesitas y pregunta por el costo de la consulta y qué incluye. Si necesitas que te representemos, revisamos contigo el alcance y los honorarios antes de contratar.
             </p>
           </div>
         </div>

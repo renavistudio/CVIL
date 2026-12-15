@@ -199,11 +199,22 @@ try {
   await page.waitForFunction(()=>document.documentElement.dataset.seoReady==='true');
   await page.locator('#contact button[type="submit"]').click();
   await page.getByText('Please enter your first name.').waitFor();
+  assert.equal(await page.evaluate(() => window.dataLayer?.length ?? 0), 0);
   await page.locator('#contact input[name="name"]').fill('Alex Smith');
   assert.equal(await page.locator('#service').inputValue(), '');
   await page.evaluate(()=>{window.__openedUrl='';window.open=(url)=>{window.__openedUrl=String(url);return null;};});
   await page.locator('#contact button[type="submit"]').click();
   await page.waitForFunction(()=>!!window.__openedUrl);
+  const contactEvents = await page.evaluate(() => {
+    document.addEventListener('click', event => event.preventDefault(), { once: false });
+    for (const prefix of ['tel:', 'https://wa.me/', 'https://maps.google.com/']) {
+      document.querySelector(`#home a[href^="${prefix}"]`).click();
+    }
+    return window.dataLayer;
+  });
+  assert.deepEqual(contactEvents.map(item => item.event), ['click_whatsapp', 'click_tel', 'click_whatsapp', 'click_directions']);
+  assert.ok(!JSON.stringify(contactEvents).includes('Alex Smith'));
+  assert.equal(contactEvents[0].placement, 'contact_form');
   assert.ok(decodeURIComponent(await page.evaluate(()=>window.__openedUrl)).includes('Hello, my name is Alex Smith.'),'English WhatsApp request');
   for (const route of ROUTES) {
     await page.goto(origin+route,{waitUntil:'load'});

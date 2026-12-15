@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { recordContact } from '../contactEvents';
 import { Phone, MapPin, AlertCircle, CheckCircle, ChevronDown } from 'lucide-react';
 
 interface ContactFormProps {
@@ -65,6 +66,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
         const waUrl = `https://wa.me/524432735543?text=${encodeURIComponent(waMessage)}`;
 
         window.open(waUrl, '_blank', 'noopener,noreferrer');
+        recordContact('click_whatsapp', 'contact_form');
         setIsSubmitting(false);
         setSubmittedSuccess(true);
         setTimeout(() => setSubmittedSuccess(false), 6000);

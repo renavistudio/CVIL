@@ -3,6 +3,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client';
 import App, { preparePage } from './App';
 import './index.css';
 import { setTranslationMap } from './localize';
+import { trackContactLink } from './contactEvents';
 
 interface ErrorBoundaryProps {
   children: ReactNode;
@@ -43,6 +44,7 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
 const rootElement = document.getElementById('root');
 async function start() {
   if (!rootElement) return;
+  document.addEventListener('click', trackContactLink, true);
   if (window.location.pathname === '/en' || window.location.pathname.startsWith('/en/')) {
     const english = await import('./data/en-translations.json');
     setTranslationMap(english.default);
