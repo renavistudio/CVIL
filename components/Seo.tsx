@@ -23,9 +23,18 @@ export default function Seo() {
     meta('property', 'og:description', page.description);
     meta('property', 'og:url', url);
     meta('property', 'og:type', page.type === 'article' ? 'article' : 'website');
-    const image = SITE.url + (page.image || '/images/og-image.webp');
+    const image = SITE.url + (page.image || '/images/socios-cvil.jpg');
+    const alt = page.image ? page.h1 : page.lang === 'en'
+      ? 'Founding partners of CVIL Abogados in Zamora'
+      : 'Socios fundadores de CVIL Abogados en Zamora';
     meta('property', 'og:image', image);
-    meta('property', 'og:image:alt', page.h1);
+    meta('property', 'og:image:alt', alt);
+    if (!page.image) {
+      meta('property', 'og:image:type', 'image/jpeg');
+      meta('property', 'og:image:width', '1200');
+      meta('property', 'og:image:height', '630');
+    }
+    meta('name', 'twitter:image:alt', alt);
     meta('name', 'twitter:image', image);
     meta('name', 'twitter:title', page.title);
     meta('name', 'twitter:description', page.description);

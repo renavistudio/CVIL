@@ -497,7 +497,7 @@ export function getStructuredData(pathname) {
     knowsAbout: ['Derecho penal', 'Derecho corporativo', 'Derecho laboral'],
     telephone: SITE.phones, email: 'contacto@cvilabogados.mx',
     description: 'Despacho de derecho penal, corporativo y laboral. Oficina en Zamora, Michoacán, y atención de asuntos en todo México.',
-    logo: `${SITE.url}/images/CVIL%20Logo.webp`, image: `${SITE.url}/images/og-image.webp`,
+    logo: `${SITE.url}/images/CVIL%20Logo.webp`, image: `${SITE.url}/images/socios-cvil.jpg`,
     address: { '@type': 'PostalAddress', streetAddress: 'Calle Suiza 721, Piso 3, Col. La Luneta', addressLocality: 'Zamora de Hidalgo', addressRegion: 'Michoacán', postalCode: '59689', addressCountry: 'MX' },
     geo: { '@type': 'GeoCoordinates', latitude: 19.9757124, longitude: -102.289546 },
     hasMap: SITE.map,
