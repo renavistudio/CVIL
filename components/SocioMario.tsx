@@ -23,6 +23,7 @@ const SocioMario: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                         <div className="w-full md:w-2/3">
                             <h1 className="text-4xl md:text-5xl font-serif text-obsidian mb-4">Dr. Mario Enrique Cervantes Vieyra</h1>
                             <p className="text-gold font-semibold uppercase tracking-widest text-sm mb-6">Socio fundador · Litigio penal y asesoría a víctimas</p>
+                            <p className="mb-4 text-sm text-obsidian"><strong>Cédula de Licenciatura en Derecho · 11796472</strong><br />Universidad del Valle de Atemajac, Plantel Zamora</p>
                             <div className="prose prose-lg text-charcoal/80 font-light">
                                 <p className="mb-4">Mario Enrique Cervantes Vieyra es socio fundador de CVIL. Su práctica se concentra en litigio penal, defensa de personas y empresas, y asesoría jurídica a víctimas ante autoridades estatales y federales.</p>
                                 <p>La atención parte de conocer los hechos, revisar el expediente y entender qué necesita resolver el cliente. A partir de esa información, explica las alternativas de defensa y prepara las actuaciones que corresponden a la etapa del procedimiento.</p>

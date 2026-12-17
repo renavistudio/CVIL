@@ -106,10 +106,11 @@ const ContactForm: React.FC<ContactFormProps> = ({ onOpenPrivacy }) => {
                             <div className="flex items-start space-x-6">
                                 <Phone className="w-5 h-5 text-gold mt-1" />
                                 <div>
-                                    <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">Llamadas / WhatsApp</p>
+                                    <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">Dr. Mario Cervantes · Llamadas y WhatsApp</p>
                                     <a href="tel:+524432735543" className="text-xl font-serif text-white hover:text-gold transition-colors block mb-1">
                                         443 273 5543
                                     </a>
+                                    <p className="text-[10px] font-bold text-gray-300 uppercase tracking-widest mt-3 mb-1">Teléfono de oficina</p>
                                     <a href="tel:+523511277317" className="text-xl font-serif text-white hover:text-gold transition-colors block mb-1">351 127 7317</a>
                                 </div>
                             </div>

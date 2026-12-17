@@ -57,7 +57,7 @@ const SocioAlejandro: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                 <div className="bg-offwhite p-6 border border-gray-100 hover:border-gold/50 transition-colors">
                                     <h3 className="font-bold text-lg mb-1 text-obsidian">Licenciatura en Derecho</h3>
                                     <p className="text-xs text-gold font-semibold mb-3">Cédula Federal: 11122194</p>
-                                    <p className="text-sm text-charcoal/70">Formación profesional en Derecho. Cédula federal 11122194.</p>
+                                    <p className="text-sm text-charcoal/70">Universidad UNIVER, Plantel Zamora</p>
                                 </div>
                             </div>
                         </section>

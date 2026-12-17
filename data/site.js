@@ -467,10 +467,11 @@ export function getPageMeta(pathname) {
 const PARTNER_PROFILES = {
   mario: {
     name: 'Dr. Mario Enrique Cervantes Vieyra',
+    credential: '11796472',
     jobTitle: 'Socio fundador · Litigio penal y asesoría a víctimas',
     image: '/images/dsc/DSC_6010_opt.webp',
     knowsAbout: ['Litigio penal', 'Juicios orales', 'Juicio de amparo', 'Asesoría jurídica a víctimas', 'Litigio estratégico'],
-    alumniOf: ['Instituto Especializado en Ciencias Penales (IECP)', 'Universidad Contemporánea de las Américas (UNICLA)'],
+    alumniOf: ['Universidad del Valle de Atemajac, Plantel Zamora', 'Instituto Especializado en Ciencias Penales (IECP)', 'Universidad Contemporánea de las Américas (UNICLA)'],
   },
   alejandro: {
     name: 'Lic. Alejandro Arriaga Bastida',

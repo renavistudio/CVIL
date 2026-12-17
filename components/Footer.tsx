@@ -7,8 +7,10 @@ const Footer: React.FC = () => (
       <div className="footer-top">
         <a href="/" aria-label="Inicio de CVIL"><Logo showText={false} className="h-[55px] invert brightness-0" /></a>
         <div className="footer-contact">
-          <p>Llamadas / WhatsApp</p>
-          <div className="footer-numbers"><a href="tel:+524432735543">443 273 5543</a><a href="tel:+523511277317">351 127 7317</a></div>
+          <div className="footer-numbers">
+            <div><p>Dr. Mario Cervantes</p><a href="tel:+524432735543">443 273 5543</a></div>
+            <div><p>Teléfono de oficina</p><a href="tel:+523511277317">351 127 7317</a></div>
+          </div>
         </div>
         <nav aria-label="Redes sociales" className="footer-social">
           <a href="https://www.linkedin.com/company/144049091" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
