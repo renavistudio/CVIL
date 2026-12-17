@@ -14,7 +14,7 @@ const loadMotionFeatures = () => new Promise<typeof import('./motionFeatures').d
   sections.forEach(section => observer.observe(section));
 });
 import Navbar from './Navbar';
-import LiveTicker from './LiveTicker';
+
 import Hero from './Hero';
 import Partners from './Partners';
 import Stats from './Stats';
@@ -58,8 +58,15 @@ export default function HomePage() {
         <Navbar />
         <main>
           <Hero />
+          <Services />
           <Partners paused={!!activeSocio} onOpenSocio={(id) => { window.location.hash = id === 1 ? '#/socio/mario-cervantes' : '#/socio/alejandro-arriaga'; }} />
-          <Stats /><LiveTicker /><CaseSuccess /><BentoGrid /><Services /><Manifesto /><BlogSection /><ContactForm /><Location />
+          <Stats />
+          <CaseSuccess />
+          <Manifesto />
+          <ContactForm />
+          <Location />
+          <BentoGrid />
+          <BlogSection />
         </main>
         <Footer /><ChatWidget />
       </div>

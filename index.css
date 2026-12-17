@@ -122,3 +122,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid #B8860B; outline-offs
  .footer-bottom { display:block;margin-top:20px; }
  .footer-legal { justify-content:space-between;margin-top:12px; }
 }
+
+/* Contain page overflow without creating a scroll container around sticky content. */
+html { overflow-x: hidden; overscroll-behavior-x: none; }
+@supports (overflow: clip) {
+  html, body { overflow-x: clip; }
+}

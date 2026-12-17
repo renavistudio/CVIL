@@ -1,9 +1,10 @@
+import { consultLink } from '../consultLink';
 import React from 'react';
 import { ShieldCheck } from 'lucide-react';
 
 const Manifesto: React.FC = () => {
   return (
-    <section id="manifesto" className="py-8 lg:py-12 bg-obsidian text-white relative overflow-hidden flex items-center justify-center min-h-[600px]">
+    <section id="manifesto" className="scroll-mt-20 py-8 lg:py-12 bg-obsidian text-white relative overflow-hidden flex items-center justify-center min-h-[600px]">
 
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
@@ -35,15 +36,15 @@ const Manifesto: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-center gap-12 text-left max-w-4xl mx-auto mt-16">
           <div className="flex-1 p-6 border-l border-white/10 bg-white/[0.02] backdrop-blur-sm hover:bg-white/[0.05] transition-colors">
             <h3 className="text-lg font-bold mb-4 text-white">Seguimiento de tu asunto</h3>
-            <p className="text-gray-400 text-sm font-light leading-relaxed">
+            <p className="text-gray-200 text-base leading-relaxed">
               Te explicamos las actuaciones realizadas, los pendientes y los siguientes pasos en un lenguaje que puedas entender.
             </p>
           </div>
           <div className="flex-1 p-6 border-l border-white/10 bg-white/[0.02] backdrop-blur-sm hover:bg-white/[0.05] transition-colors">
-            <h3 className="text-lg font-bold mb-4 text-white">¿Cuánto cuesta la primera consulta?</h3>
-            <p className="text-gray-400 text-sm font-light leading-relaxed">
-              Al pedir tu cita, cuéntanos qué necesitas y pregunta por el costo de la consulta y qué incluye. Si necesitas que te representemos, revisamos contigo el alcance y los honorarios antes de contratar.
-            </p>
+            <h3 className="text-lg font-bold mb-4 text-white">Costo de la primera consulta</h3>
+            <p className="text-gray-200 text-base leading-relaxed">
+              Al escribirnos, menciona el tema de tu consulta. Si también necesitas que un abogado te represente, pregunta qué se cobra por separado.</p>
+            <a href={consultLink('fees')} target="_blank" rel="noopener noreferrer" className="inline-block py-3 mt-2 text-sm text-white font-semibold underline underline-offset-4">Preguntar por el costo y la disponibilidad</a>
           </div>
         </div>
       </div>

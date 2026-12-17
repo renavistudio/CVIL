@@ -1,3 +1,4 @@
+import { consultLink } from '../consultLink';
 import React from 'react';
 import { BLOG_ARTICLES, PRACTICE_PAGES, SITE } from '../data/site.js';
 import Navbar from './Navbar';
@@ -30,7 +31,7 @@ export default function PracticePage({ slug }: { slug: string }) {
               <p className="text-lg md:text-xl text-charcoal mb-6">{practice.subtitle}</p>
               <p className="text-base text-charcoal leading-relaxed mb-8">{practice.p1}</p>
               <div className="flex flex-wrap gap-4">
-                <a href={`https://wa.me/524432735543?text=${encodeURIComponent(`Hola, quiero consultar sobre ${practice.h1.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold text-white text-xs font-bold uppercase tracking-widest rounded-sm">{contactLabels[slug] ?? 'Consultar mi asunto'}</a>
+                <a href={consultLink(slug)} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold text-white text-xs font-bold uppercase tracking-widest rounded-sm">{contactLabels[slug] ?? 'Consultar mi asunto'}</a>
                 <a href="tel:+524432735543" className="px-8 py-4 border border-obsidian text-xs font-bold uppercase tracking-widest rounded-sm">Llamar: 443 273 5543</a>
               </div>
             </div>
@@ -65,7 +66,7 @@ export default function PracticePage({ slug }: { slug: string }) {
               <p className="text-sm text-gray-300 leading-relaxed mb-5">{practice.consultationText}</p>
               <p className="text-sm mb-4"><span>Nuestra oficina está en Zamora; atendemos asuntos de todo México.</span><br />{SITE.address}</p>
               <p className="text-sm text-gray-300 mb-4"><span>Área a cargo de </span><a href={slug === 'abogados-penalistas-zamora' ? '/socios/mario-cervantes' : '/socios/alejandro-arriaga'} className="text-gold underline">{slug === 'abogados-penalistas-zamora' ? 'Dr. Mario Enrique Cervantes Vieyra' : 'Lic. Alejandro Arriaga Bastida'}</a></p>
-              <div className="flex flex-wrap gap-6 text-sm"><a href={SITE.map} target="_blank" rel="noopener noreferrer" className="text-gold underline">Cómo llegar al despacho</a><a href="/#partners" className="underline">Conoce al equipo de CVIL</a><a href="https://wa.me/524432735543" target="_blank" rel="noopener noreferrer" className="underline">Escribir al 443 273 5543</a><a href="tel:+523511277317" className="underline">Oficina: 351 127 7317</a></div>
+              <div className="flex flex-wrap gap-6 text-sm"><a href={SITE.map} target="_blank" rel="noopener noreferrer" className="text-gold underline">Cómo llegar al despacho</a><a href="/#partners" className="underline">Conoce al equipo de CVIL</a><a href={consultLink(slug)} target="_blank" rel="noopener noreferrer" className="underline">Escribir al 443 273 5543</a><a href="tel:+523511277317" className="underline">Oficina: 351 127 7317</a></div>
             </section>
             <nav aria-label="Servicios relacionados" className="mt-10 flex flex-wrap gap-5 text-sm">
               {PRACTICE_PAGES.filter((item) => practice.related.includes(item.slug)).map((item) => <a key={item.slug} href={`/${item.slug}`} className="underline">{item.linkLabel}</a>)}

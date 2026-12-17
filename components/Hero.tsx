@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, X } from 'lucide-react';
+import { consultLink } from '../consultLink';
 import { SITE } from '../data/site.js';
 
 const Hero: React.FC = () => {
@@ -18,13 +19,14 @@ const Hero: React.FC = () => {
             <p className="text-2xl sm:text-3xl lg:text-[2.25rem] leading-tight font-serif font-normal tracking-tight text-charcoal/75 mb-5 lg:mb-7">Hablemos de <span className="italic text-stone-ink font-light">tu asunto.</span></p>
             <p className="text-base lg:text-xl text-charcoal leading-relaxed max-w-2xl">¿Te llegó un citatorio, un cliente dejó de pagarte o tienes un desacuerdo con tu socio? Cuéntanos qué pasó y si tienes una fecha límite.</p>
             <div className="mt-6 flex flex-wrap gap-4 items-center">
-              <a href="https://wa.me/524432735543?text=Hola%2C%20me%20interesa%20agendar%20una%20consulta%20con%20CVIL%20Abogados." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-4 bg-gold text-obsidian hover:text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-obsidian transition-colors shadow-lg w-full sm:w-auto">Agendar consulta por WhatsApp<ArrowRight className="w-4 h-4" /></a>
+              <a href={consultLink("home")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-4 bg-gold text-obsidian hover:text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-obsidian transition-colors shadow-lg w-full sm:w-auto">Consultar por WhatsApp<ArrowRight className="w-4 h-4" /></a>
               <a href="tel:+524432735543" className="font-semibold text-sm underline underline-offset-4 py-3">Llamar al 443 273 5543</a>
-              <a href={SITE.map} target="_blank" rel="noopener noreferrer" className="text-sm underline underline-offset-4 py-3">Cómo llegar a La Luneta</a>
+              <a href={SITE.map} target="_blank" rel="noopener noreferrer" className="text-sm underline underline-offset-4 py-3">Suiza 721, piso 3 · La Luneta · Cómo llegar</a>
+              <a className="text-sm underline underline-offset-4 py-3" href="#manifesto">Costo de la consulta</a>
             </div>
             <div className="mt-5 border-t border-gray-200 pt-4 space-y-2 text-sm leading-relaxed text-charcoal">
               <p><a className="font-semibold hover:underline" href="/socios/mario-cervantes">Dr. Mario Enrique Cervantes Vieyra</a> · <a href="/abogados-penalistas-zamora" className="underline">Defensa penal</a></p>
-              <p><a className="font-semibold hover:underline" href="/socios/alejandro-arriaga">Lic. Alejandro Arriaga Bastida</a> · <a href="/abogados-corporativos-zamora" className="underline">Empresas y socios</a></p>
+              <p><a className="font-semibold hover:underline" href="/socios/alejandro-arriaga">Lic. Alejandro Arriaga Bastida</a> · <a href="/abogados-corporativos-zamora" className="underline">Empresas y socios</a><span className="block text-xs text-charcoal/80 mt-1">Cédula Federal: 11122194</span></p>
             </div>
           </div>
         </div>

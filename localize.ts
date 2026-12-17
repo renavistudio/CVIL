@@ -14,6 +14,7 @@ function translateTopic(topic: string): string {
 }
 
 function translateWhatsAppMessage(message: string): string {
+  if (translations[message]) return translations[message];
   const articlePrefix = 'Hola, quiero agendar una consulta sobre este asunto: ';
   if (message.startsWith(articlePrefix)) {
     return `Hello, I would like to schedule a consultation about: ${translateTopic(message.slice(articlePrefix.length))}`;

@@ -1,3 +1,4 @@
+import { consultLink } from '../consultLink';
 import React, { useState } from 'react';
 import { m, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight, Shield, FileSignature, Building2, Users, Landmark, TreePine, X } from 'lucide-react';
@@ -133,23 +134,24 @@ const Services: React.FC = () => {
                                     En qué podemos ayudarte
                                 </span>
                             </m.div>
-                            <h2 className="text-5xl md:text-7xl font-serif text-white leading-[0.9] tracking-tight">
+                            <h2 className="text-5xl md:text-7xl font-serif text-white leading-[1.05] tracking-tight">
                                 Asuntos que <span className="text-stone italic font-light">atendemos.</span>
                             </h2>
                         </div>
                     </div>
 
-                    <p className="text-gray-300 leading-relaxed max-w-2xl mb-8">Atendemos asuntos penales, corporativos y laborales. Elige el servicio que corresponde a tu caso.</p>
+                    <p className="text-gray-300 leading-relaxed max-w-2xl mb-8">Elige el asunto que quieres resolver para ver cómo podemos ayudarte en Zamora.</p>
                     {/* Grid */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {services.map((service, idx) => (
                             <m.div
                                 key={service.id}
+                                id={service.id === 4 ? "marcas" : undefined} style={{scrollMarginTop: 96}}
                                 initial={false}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: idx * 0.1, duration: 0.6 }}
-                                className="group relative min-h-[420px] gap-8 bg-[#0A0A0A] border border-white/5 overflow-hidden flex flex-col justify-between p-6 lg:p-8 transition-all duration-500 hover:border-white/20"
+                                className="group relative min-h-[275px] lg:min-h-[350px] gap-5 bg-[#0A0A0A] border border-white/5 overflow-hidden flex flex-col justify-between p-6 lg:p-8 transition-all duration-500 hover:border-white/20"
                             >
                                 {/* BG image */}
                                 <div className="absolute inset-0">
@@ -170,7 +172,7 @@ const Services: React.FC = () => {
 
                                 {/* Top */}
                                 <div className="relative z-10 flex justify-between items-start">
-                                    <service.icon className="w-16 h-16 text-white/50 group-hover:text-white/80 transition-colors duration-300" strokeWidth={1} />
+                                    <service.icon className="w-10 h-10 lg:w-14 lg:h-14 text-white/70 group-hover:text-white/80 transition-colors duration-300" strokeWidth={1} />
                                 </div>
 
                                 {/* Bottom */}
@@ -181,7 +183,7 @@ const Services: React.FC = () => {
                                     <p className="text-gray-300 text-sm font-light leading-relaxed mb-5 transition-opacity duration-300">
                                         {service.description}
                                     </p>
-                                    {service.href ? <a href={service.href} className="inline-flex items-center gap-2 text-white text-xs font-semibold underline underline-offset-4">{service.actionText}<ArrowUpRight className="w-3 h-3" /></a> : <button onClick={() => setSelected(service)} className="inline-flex items-center gap-2 text-white text-xs font-semibold underline underline-offset-4">{service.actionText}<ArrowUpRight className="w-3 h-3" /></button>}
+                                    {service.href ? <a href={service.href} className="inline-flex items-center gap-2 text-white text-sm py-2 font-semibold underline underline-offset-4">{service.actionText}<ArrowUpRight className="w-3 h-3" /></a> : <button onClick={() => setSelected(service)} className="inline-flex items-center gap-2 text-white text-sm py-2 font-semibold underline underline-offset-4">{service.actionText}<ArrowUpRight className="w-3 h-3" /></button>}
                                 </div>
                             </m.div>
                         ))}
@@ -258,7 +260,7 @@ const Services: React.FC = () => {
                                     </div>
 
                                     <a
-                                        href={`https://wa.me/524432735543?text=${encodeURIComponent("Hola, buen día. Vi su página web y busco asesoría especializada en " + selected.title + ". Me gustaría agendar una cita.")}`}
+                                        href={consultLink("marca")}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         onClick={() => setSelected(null)}

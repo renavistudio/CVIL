@@ -6,6 +6,13 @@ declare global {
   }
 }
 
+function contactSource() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('utm_campaign') === 'perfil_zamora') return 'google_profile';
+  const source = params.get('utm_source')?.toLowerCase();
+  return source && ['instagram', 'facebook', 'linkedin', 'lawzana'].includes(source) ? source : 'other';
+}
+
 export function recordContact(action: ContactAction, placement: string) {
   const queue = window.dataLayer ??= [];
   queue.push({
@@ -13,7 +20,7 @@ export function recordContact(action: ContactAction, placement: string) {
     placement,
     language: document.documentElement.lang,
     page: window.location.pathname,
-    source: new URLSearchParams(window.location.search).get('utm_campaign') === 'perfil_zamora' ? 'google_profile' : 'other',
+    source: contactSource(),
   });
 }
 

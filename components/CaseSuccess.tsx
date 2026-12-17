@@ -3,9 +3,10 @@ import { m } from 'framer-motion';
 import { CaseStudy } from '../types';
 import { FileText, CheckCircle2, ArrowRight } from 'lucide-react';
 
-const cases: (CaseStudy & { imageWidth: number })[] = [
+const cases: (CaseStudy & { imageWidth: number, href: string, linkText: string })[] = [
     {
         id: 1,
+        href: "/abogados-corporativos-zamora", linkText: "Resolver un desacuerdo entre socios",
         category: "Socios y empresa",
         title: "Un desacuerdo que detenía las decisiones",
         result: "Operación restablecida",
@@ -16,6 +17,7 @@ const cases: (CaseStudy & { imageWidth: number })[] = [
     },
     {
         id: 2,
+        href: "/abogados-mercantiles-zamora", linkText: "Consultar por un conflicto comercial",
         category: "Adeudos y litigios",
         title: "Cuentas bancarias necesarias para pagar la nómina",
         result: "Fondos disponibles",
@@ -26,6 +28,7 @@ const cases: (CaseStudy & { imageWidth: number })[] = [
     },
     {
         id: 3,
+        href: "/abogados-laborales-zamora", linkText: "Revisar una separación laboral en mi empresa",
         category: "Laboral para empresas",
         title: "La separación de un directivo por conflicto de interés",
         result: "Terminación documentada",
@@ -36,6 +39,7 @@ const cases: (CaseStudy & { imageWidth: number })[] = [
     },
     {
         id: 4,
+        href: "#marcas", linkText: "Consultar sobre mi marca",
         category: "Marcas",
         title: "Una marca registrada por un excolaborador",
         result: "Marca recuperada",
@@ -101,6 +105,7 @@ const CaseSuccess: React.FC = () => {
                                     <p className="text-charcoal/70 text-sm leading-relaxed mb-6 border-l-2 border-gray-100 pl-4 group-hover:border-obsidian transition-colors flex-1">
                                         {c.description}
                                     </p>
+                                    <a href={c.href} className="inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4 py-2">{c.linkText}<ArrowRight size={16} aria-hidden="true" /></a>
 
                                 </div>
                             </m.div>

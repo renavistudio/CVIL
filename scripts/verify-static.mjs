@@ -197,6 +197,10 @@ try {
   await page.waitForURL(origin+'/blog');
   await page.goto(origin+'/en',{waitUntil:'load'});
   await page.waitForFunction(()=>document.documentElement.dataset.seoReady==='true');
+  const feeLink = await page.locator('#manifesto a[href*="wa.me"]').getAttribute('href');
+  assert.match(new URL(feeLink).searchParams.get('text'), /How much is the first consultation/);
+  assert.ok(await page.locator('#services').evaluate(el => el.getBoundingClientRect().top + window.scrollY < 1700));
+  assert.equal(await page.locator('#cases a').count(), 4);
   await page.locator('#contact button[type="submit"]').click();
   await page.getByText('Please enter your first name.').waitFor();
   assert.equal(await page.evaluate(() => window.dataLayer?.length ?? 0), 0);
