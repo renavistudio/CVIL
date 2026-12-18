@@ -1,5 +1,5 @@
 import { useLayoutEffect } from 'react';
-import { translateDocument } from '../localize';
+import { translateDocument, translateTopic } from '../localize';
 import { getPageMeta, getStructuredData, SITE } from '../data/site.js';
 
 export default function Seo() {
@@ -53,7 +53,7 @@ export default function Seo() {
     document.head.querySelectorAll('script[type="application/ld+json"]').forEach((node) => node.remove());
     const schema = document.createElement('script');
     schema.type = 'application/ld+json';
-    schema.textContent = JSON.stringify(getStructuredData(page.path));
+    schema.textContent = JSON.stringify(getStructuredData(page.path, translateTopic));
     document.head.appendChild(schema);
     translateDocument();
     document.documentElement.dataset.seoReady = 'true';

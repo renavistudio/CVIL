@@ -93,7 +93,16 @@ try {
       }
       assert.equal(state.roots,1);assert.equal(state.main,1);assert.equal(state.schema.length,1);
       assert.deepEqual(errors,[],`${pathname}: browser errors`);
-      assert.ok(!state.schema[0]['@graph'].some(e=>e.aggregateRating||e['@type']==='FAQPage'));
+      const graph=state.schema[0]['@graph'];
+      assert.ok(!graph.some(e=>e.aggregateRating));
+      const faq=graph.find(e=>e['@type']==='FAQPage');
+      if(meta.type==='practice'){
+        const rows=await page.locator('#preguntas h3').evaluateAll(headings=>headings.map(h=>[h.textContent,h.nextElementSibling.textContent]));
+        assert.equal(rows.length,6);
+        assert.deepEqual(faq.mainEntity.map(q=>[q.name,q.acceptedAnswer.text]),rows,pathname);
+        assert.equal(faq.about['@id'],graph.find(e=>e['@type']==='Service')['@id']);
+        assert.ok(rows.every(([q])=>q.startsWith('¿')||q.includes('¿')||meta.lang==='en'));
+      }else assert.ok(!faq);
       for (const href of state.links.filter(href=>href?.startsWith('/'))) {
         assert.ok(!href.startsWith('/#/blog'),`${pathname}: legacy blog link`);
         const url=new URL(href,origin);
@@ -160,6 +169,10 @@ try {
   assert.equal(config.cleanUrls,true);assert.equal(config.trailingSlash,false);assert.ok(!config.rewrites);
   const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
   for(const route of ROUTES)assert.equal(sitemap.includes(`<loc>${SITE.url}${route==='/'?'/':route}</loc>`),!getPageMeta(route).noindex,`${route}: sitemap indexability`);
+  const full=await fs.readFile(path.join(dist,'llms-full.txt'),'utf8');
+  const visible=ROUTES.filter(route=>!getPageMeta(route).noindex);
+  assert.equal(sitemap.match(/<xhtml:link /g).length,visible.length*3);
+  for(const route of visible)assert.ok(full.includes('## '+SITE.url+route+'\n'));
   assert.ok(!sitemap.includes('<lastmod>')); // No fabricated freshness.
   const desktop=await browser.newPage({viewport:{width:1440,height:900}});
   await desktop.goto(origin+'/',{waitUntil:'load'});

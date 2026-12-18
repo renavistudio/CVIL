@@ -39,6 +39,7 @@ try {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
   // External maps and fonts are unnecessary for HTML generation and can stall builds.
   await context.route('**/*', (route) => route.request().url().startsWith(origin) ? route.continue() : route.abort());
+  const content = new Map();
   for (const pathname of [...ROUTES, '/404.html']) {
     const page = await context.newPage();
     const errors = [];
@@ -68,6 +69,12 @@ try {
       while (walker.nextNode()) if (walker.currentNode.nextSibling?.nodeType === Node.TEXT_NODE) boundaries.push(walker.currentNode);
       for (const node of boundaries) node.after(document.createComment(' '));
     });
+    if (!meta.noindex) {
+      const copy = await page.locator('main').evaluate(main =>
+        [...main.querySelectorAll('h1,h2,h3,p,li,summary')].filter(n => !n.closest('nav,form') && !n.parentElement.closest('li'))
+          .map(n => n.innerText.trim().replace(/\s+/g,' ')).filter(Boolean).join('\n\n'));
+      content.set(SITE.url + pathname, copy);
+    }
     let html = await page.content();
     // Animation features are activated when their sections become visible.
     // Do not persist Vite's runtime preload from the prerender viewport.
@@ -92,7 +99,22 @@ try {
     await page.close();
   }
   // Sitemap includes only the canonical, indexable routes. Do not invent lastmod dates.
-  const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ROUTES.filter((route) => !getPageMeta(route).noindex).map((route) => `  <url><loc>${SITE.url}${route === '/' ? '/' : route}</loc></url>`).join('\n') + '\n</urlset>\n';
+  const entries = ROUTES.filter(route => !getPageMeta(route).noindex).map(route => {
+    const {sourcePath} = getPageMeta(route);
+    const es = SITE.url + sourcePath;
+    const en = SITE.url + '/en' + (sourcePath === '/' ? '' : sourcePath);
+    const links = [['es-MX',es],['en',en],['x-default',es]].map(([lang,href]) =>
+      '<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+href+'"/>').join('');
+    return '  <url><loc>'+SITE.url+route+'</loc>'+links+'</url>';
+  });
+  const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries.join('\n') + '\n</urlset>\n';
+  const overview = (await fs.readFile(path.join(dist,'llms.txt'),'utf8')).trim();
+  const missing = [...content.keys()].filter(url => !overview.includes('('+url+')') && !overview.includes(' '+url+'\n'));
+  const directory = overview + '\n\n## Más páginas / Additional pages\n' +
+    missing.map(url => '- ['+getPageMeta(new URL(url).pathname).h1+']('+url+')').join('\n') +
+    '\n- [Texto completo / Full text]('+SITE.url+'/llms-full.txt)\n';
+  for (const file of ['llms.txt','llms.md']) await fs.writeFile(path.join(dist,file),directory);
+  await fs.writeFile(path.join(dist,'llms-full.txt'),overview+'\n'+[...content].map(([url,copy]) => '\n## '+url+'\n\n'+copy+'\n').join(''));
   await fs.writeFile(path.join(dist, 'sitemap.xml'), sitemap, 'utf8');
   await context.close();
 } finally {

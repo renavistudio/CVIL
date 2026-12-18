@@ -9,7 +9,7 @@ export function setTranslationMap(map: Record<string, string>) {
   enabled = true;
 }
 
-function translateTopic(topic: string): string {
+export function translateTopic(topic: string): string {
   return translations[topic] ?? translationsByLowercase.get(topic.toLocaleLowerCase('es-MX')) ?? topic;
 }
 

@@ -5,6 +5,14 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import ChatWidget from './ChatWidget';
 
+const laws: Record<string, [string,string]> = {
+  'abogados-corporativos-zamora': ['LGSM','Ley General de Sociedades Mercantiles'],
+  'derecho-corporativo-zamora': ['CCom','Código de Comercio'],
+  'abogados-laborales-zamora': ['LFT','Ley Federal del Trabajo'],
+  'abogados-mercantiles-zamora': ['LGTOC','Ley General de Títulos y Operaciones de Crédito'],
+  'abogados-penalistas-zamora': ['CNPP','Código Nacional de Procedimientos Penales'],
+};
+
 const contactLabels: Record<string, string> = {
   'abogados-corporativos-zamora': 'Consultar por un asunto entre socios',
   'derecho-corporativo-zamora': 'Agendar revisión de contrato',
@@ -15,6 +23,7 @@ const contactLabels: Record<string, string> = {
 
 export default function PracticePage({ slug }: { slug: string }) {
   const practice = PRACTICE_PAGES.find((item) => item.slug === slug)!;
+  const [code, law] = laws[slug];
   const guides = BLOG_ARTICLES.filter((item) => practice.guides.includes(item.slug));
   return (
     <div className="min-h-screen bg-white text-obsidian font-sans">
@@ -53,9 +62,20 @@ export default function PracticePage({ slug }: { slug: string }) {
                 <ul className="list-disc pl-5 space-y-3 text-charcoal leading-relaxed">{practice.documents.map((item) => <li key={item}>{item}</li>)}</ul>
               </section>
             </div>
-            <section className="mt-12 bg-white border border-gray-200 p-6 md:p-8">
+            <section id="preguntas" className="mt-12 scroll-mt-28">
               <h2 className="text-2xl font-serif mb-6">Dudas antes de contratar</h2>
-              <div className="space-y-6">{practice.faqs.map(([question, answer]) => <div key={question}><h3 className="font-semibold mb-2">{question}</h3><p className="text-charcoal leading-relaxed">{answer}</p></div>)}</div>
+              <div className="border-y border-gray-300 divide-y divide-gray-300">
+                {practice.faqs.map(([question, answer]) => (
+                  <div key={question} className="grid md:grid-cols-5 gap-3 md:gap-10 py-6">
+                    <h3 className="md:col-span-2 font-serif text-xl leading-snug">{question}</h3>
+                    <p className="md:col-span-3 text-charcoal leading-relaxed">{answer}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center justify-between gap-5 mt-6">
+                <a className="text-sm underline underline-offset-4" href={'https://www.diputados.gob.mx/LeyesBiblio/pdf/' + code + '.pdf'} target="_blank" rel="noopener noreferrer">{law}</a>
+                <a className="font-semibold underline underline-offset-4" href={consultLink(slug)} target="_blank" rel="noopener noreferrer">Hablar de mi caso</a>
+              </div>
             </section>
             {guides.length > 0 && <section className="mt-12">
               <h2 className="text-2xl font-serif mb-5">Guías sobre este problema</h2>

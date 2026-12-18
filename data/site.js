@@ -136,21 +136,21 @@ export const PRACTICE_PAGES = [
     "slug": "abogados-corporativos-zamora",
     "title": "Abogados corporativos en Zamora, Michoacán | CVIL",
     "h1": "Abogados corporativos en Zamora, Michoacán",
-    "description": "Asesoría para empresas y socios en Zamora: conflictos societarios, acuerdos y revisión legal de negocios. CVIL, en La Luneta. Agenda una consulta.",
-    "subtitle": "¿Las decisiones entre socios se han vuelto un problema? Empecemos por aclarar las facultades de cada persona y lo que necesita la empresa para continuar.",
-    "p1": "Un desacuerdo puede afectar pagos, acceso a información o la marcha del negocio. Para ayudarte, necesitamos entender qué ocurrió y qué dicen el acta constitutiva, los acuerdos y los poderes vigentes. Con esa base podemos distinguir una diferencia que se puede negociar de un asunto que requiere una actuación formal.",
+    "description": "Asesoría para socios y empresas en Zamora. Revisamos poderes, decisiones de asamblea y acuerdos para vender una participación o salir del negocio.",
+    "subtitle": "¿Tu socio quiere vender su parte o tomó una decisión sin consultarte?",
+    "p1": "Antes de aceptar un precio o firmar un acta, revisamos quién puede decidir, qué porcentaje representa cada socio y qué compromisos seguirían a tu nombre al salir.",
     "sections": [
       [
         "Quién decide y con qué facultades",
-        "La participación en la sociedad y el cargo de administrador no son lo mismo. Contrastamos los documentos de la empresa con la decisión que se quiere tomar: quién debe aprobarla, quién puede firmar y qué constancias hacen falta. Esto ayuda a evitar acuerdos que después no puedan llevarse a la práctica."
+        "¿Puede el administrador pedir un crédito sin tu firma? Comparamos los poderes con las reglas de la sociedad y las autorizaciones que exige esa operación."
       ],
       [
         "Una salida o un desacuerdo entre socios",
-        "Antes de proponer una salida, conviene separar la propiedad de las participaciones, la administración y las obligaciones pendientes. Trabajamos sobre los hechos y las reglas de la sociedad para plantear una negociación o las acciones que procedan. Un conflicto no permite quitar automáticamente a alguien su calidad de socio."
+        "Si un socio quiere salir, revisamos quién puede comprar su parte, qué deudas quedan y cómo entregar el control de las cuentas y los documentos."
       ],
       [
         "Dejar los acuerdos por escrito",
-        "Cuando ya existe una decisión, ayudamos a precisar su contenido y la forma de documentarla. Revisamos actas, acuerdos y facultades para que las responsabilidades no dependan de lo que cada persona recuerda de una conversación. Las formalidades se determinan según la sociedad y el acto concreto."
+        "Una cosa es acordar una inversión y otra decidir qué recibe quien aporta. Podemos preparar el acta y dejar claros el monto, la participación y los derechos de voto."
       ]
     ],
     "situations": [
@@ -165,12 +165,28 @@ export const PRACTICE_PAGES = [
     ],
     "faqs": [
       [
-        "¿Atienden empresas pequeñas o familiares?",
-        "Sí. El tamaño de la empresa no cambia la necesidad de saber quién decide, qué se acordó y cómo resolver un desacuerdo. La consulta se enfoca en tu operación y en la decisión que tienes pendiente."
+        "Mi socio firmó sin avisarme. ¿Eso obliga a la empresa?",
+        "Depende de si podía representar a la sociedad en esa operación. Revisamos el poder vigente cuando firmó, sus límites y si hacía falta otra firma o autorización."
       ],
       [
-        "¿Se puede sacar a un socio de la empresa?",
-        "No hay una respuesta única. Depende del tipo de sociedad, sus reglas y los hechos. Puede ser necesario distinguir entre dejar un cargo, vender participaciones o ejercer una acción legal; no son trámites equivalentes."
+        "¿Puedo sacar a un socio que dejó de trabajar?",
+        "Dejar de trabajar en el negocio y dejar de ser socio son cosas distintas. Hay que revisar el tipo de sociedad y los estatutos para saber si existe una causa de exclusión o si conviene negociar la compra de su parte."
+      ],
+      [
+        "¿Tengo que pagar lo que mi socio pide por su parte?",
+        "La cifra que propone es un punto de partida. Busca si pactaron una forma de calcular el precio y revisa las deudas del negocio antes de negociar con él."
+      ],
+      [
+        "Los dos tenemos el 50 %. ¿Qué pasa si nadie cede?",
+        "Identifica la decisión que quedó bloqueada. Los estatutos pueden prever cómo resolver el empate. Si no lo hacen, revisamos si es viable acordar reglas de administración o negociar una salida."
+      ],
+      [
+        "Si vendo mi parte, ¿dejo de responder por los créditos?",
+        "Vender tu participación no cancela por sí solo un aval o una garantía personal. Antes de cerrar, revisa cada crédito y pide al acreedor que confirme por escrito cualquier liberación."
+      ],
+      [
+        "¿Atienden negocios familiares sin sociedad constituida?",
+        "Sí. Si una persona puso dinero y otra opera el negocio, podemos revisar transferencias, acuerdos y reparto de utilidades para aclarar qué aportó cada quien y qué conviene documentar."
       ]
     ],
     "guides": [
@@ -183,28 +199,28 @@ export const PRACTICE_PAGES = [
       "abogados-laborales-zamora"
     ],
     "consultationTitle": "Cuéntanos qué está detenido en tu empresa",
-    "consultationText": "Indica quiénes intervienen, qué decisión está pendiente y si existe una asamblea o una fecha próxima. Con los documentos disponibles podremos delimitar el trabajo necesario y explicarte el alcance y los honorarios antes de contratar.",
+    "consultationText": "¿Qué decisión tienes que tomar y para cuándo? Si ya te convocaron a una asamblea, dinos la fecha y qué se va a votar.",
     "linkLabel": "Empresas y socios"
   },
   {
     "slug": "derecho-corporativo-zamora",
     "title": "Revisión de contratos en Zamora | CVIL",
     "h1": "Revisión y elaboración de contratos en Zamora",
-    "description": "Revisión y elaboración de contratos comerciales, acuerdos de socios y documentos corporativos en Zamora, Michoacán. Consulta con CVIL en La Luneta.",
-    "subtitle": "Antes de firmar, asegúrate de que el documento diga lo que realmente acordaste y de entender las obligaciones que estás aceptando.",
-    "p1": "Un contrato útil explica quién hará qué, cuándo debe cumplir y qué ocurre si las cosas cambian. Podemos trabajar sobre un borrador de la otra parte o preparar el documento a partir de tu operación. La revisión empieza con los acuerdos comerciales y sus anexos, no sólo con el nombre del contrato.",
+    "description": "Abogados de contratos en Zamora. Revisamos compras, suministros, servicios y rentas de locales antes de firmar o cuando cambia lo pactado.",
+    "subtitle": "¿El contrato que te mandaron dice lo mismo que negociaste?",
+    "p1": "Comparamos el borrador con la cotización, el pedido y los correos. Te señalamos dónde podrías cobrar más tarde, absorber un gasto o quedar obligado aunque el cliente cancele.",
     "sections": [
       [
         "Lo que se entrega y cómo se paga",
-        "En contratos con clientes y proveedores, la descripción del servicio o producto debe coincidir con la operación. Revisamos entregables, importes, plazos, aceptación y comprobantes para detectar obligaciones ambiguas o puntos que todavía requieren acuerdo."
+        "¿Te pagan al entregar o hasta que el cliente dé el visto bueno? Precisamos quién recibe el trabajo, cuánto tiempo tiene para revisarlo y qué fecha pone en marcha el pago."
       ],
       [
         "Qué pasa si algo cambia o se incumple",
-        "Conviene conocer desde el principio cómo se modificará o terminará la relación, qué garantías existen y cómo se atenderán los desacuerdos. Estas cláusulas se revisan junto con las obligaciones principales; copiar una penalización de otro documento no resuelve por sí solo el riesgo de la operación."
+        "Si el comprador cambia las cantidades cuando ya empezaste, ¿quién cubre el costo extra? Podemos negociar cómo se autorizan cambios y qué gastos se reembolsan."
       ],
       [
         "Quién firma y qué documentos faltan",
-        "Comprobamos cómo se identifica a las partes y qué facultades necesitan quienes las representan. En arrendamientos comerciales o traspasos, también importa precisar los bienes, derechos y autorizaciones incluidos. Si el acto requiere otras formalidades, se identifica qué falta antes de avanzar."
+        "Verificamos que quien firma por el cliente pueda obligarlo y que los anexos incluyan la cotización correcta, las especificaciones y los plazos."
       ]
     ],
     "situations": [
@@ -219,12 +235,28 @@ export const PRACTICE_PAGES = [
     ],
     "faqs": [
       [
-        "¿Pueden revisar un contrato preparado por la otra parte?",
-        "Sí. Es importante compartir el documento completo y explicar qué se negoció fuera del texto. Así podremos señalar diferencias, condiciones poco claras y temas que conviene conversar antes de firmar."
+        "¿Pueden revisar solo las cláusulas que me preocupan?",
+        "Sí. Indícanos qué te preocupa y comparte la versión completa en la consulta. Una cláusula de pago puede depender de cómo se acepta la entrega en un anexo."
       ],
       [
-        "¿Y si el contrato ya está firmado?",
-        "También podemos revisarlo para entender las obligaciones vigentes y el problema concreto. Si ya hay un incumplimiento o una reclamación, la atención puede requerir negociación o representación en una controversia, además de la revisión del documento."
+        "¿Un pedido confirmado por correo vale aunque no haya firma en papel?",
+        "En operaciones mercantiles, un correo puede demostrar la aceptación. Importa quién lo envió, qué versión aprobó y si quedaba alguna condición pendiente. Conserva la conversación original y los archivos."
+      ],
+      [
+        "¿Quién paga el material si el cliente cancela?",
+        "Revisa cuándo autorizó la producción y qué acordaron sobre cancelaciones. Separa el material que puedes reutilizar del que compraste exclusivamente para ese pedido."
+      ],
+      [
+        "¿Qué reviso antes de rentar un local para mi negocio?",
+        "Verifica que puedas darle el uso previsto, qué instalaciones debe entregar el dueño y cuándo empieza a correr la renta. Conviene acordar qué pasa si el local aún no puede abrir."
+      ],
+      [
+        "¿Puedo cambiar un contrato que ya firmé?",
+        "Puedes proponer un cambio. Si ambas partes lo aceptan, documenten qué cláusula cambia, desde cuándo y qué sucede con los pedidos anteriores. Revisa si el contrato exige una forma específica para modificarlo."
+      ],
+      [
+        "¿Necesito un contrato nuevo para cada entrega?",
+        "Para ventas recurrentes puede funcionar un contrato general con órdenes de compra. Definan qué documento manda si el precio, el plazo o las cantidades no coinciden."
       ]
     ],
     "guides": [
@@ -236,28 +268,28 @@ export const PRACTICE_PAGES = [
       "abogados-mercantiles-zamora"
     ],
     "consultationTitle": "Comparte el borrador y la fecha de firma",
-    "consultationText": "Cuéntanos qué estás contratando, qué condiciones ya se negociaron y qué te preocupa del documento. Antes de iniciar, acordaremos si necesitas una revisión, una nueva redacción o acompañamiento en la negociación, con sus honorarios correspondientes.",
+    "consultationText": "Cuéntanos qué vas a contratar, cuándo debes firmar y qué condición quieres cambiar.",
     "linkLabel": "Contratos"
   },
   {
     "slug": "abogados-laborales-zamora",
     "title": "Abogados laborales en Zamora: defensa patronal | CVIL",
     "h1": "Abogados laborales para empresas en Zamora",
-    "description": "Defensa laboral patronal en Zamora, Michoacán: contratos, conciliación y atención de demandas para empresas y empleadores. Agenda con CVIL.",
-    "subtitle": "Si tienes personal a tu cargo, te ayudamos a preparar decisiones laborales y a responder cuando surge un conflicto.",
-    "p1": "Esta área atiende a empresas y empleadores. Una contratación, una salida o una reclamación requieren conocer la relación de trabajo y sus documentos. Te ayudamos a ordenar esa información, identificar obligaciones pendientes y preparar la actuación que corresponda, respetando los derechos de las personas trabajadoras.",
+    "description": "Abogados laborales para empresas de Zamora. Asesoría al empleador en despidos, finiquitos, conciliación y defensa ante demandas laborales.",
+    "subtitle": "¿Tu empresa recibió un citatorio de conciliación o una demanda laboral?",
+    "p1": "Dinos cuándo lo recibiste y qué fecha aparece en el documento. Si estás por terminar una relación de trabajo, también podemos revisar la causa y los pagos pendientes antes de hablar con el trabajador.",
     "sections": [
       [
         "Antes de terminar una relación laboral",
-        "Es necesario conocer los hechos, la antigüedad, los pagos y el motivo de la decisión antes de elegir cómo actuar. Trabajamos con el expediente disponible para distinguir los escenarios y preparar la documentación. Un recibo o un acta administrativa no evitan por sí solos una reclamación."
+        "Si piensas despedir a alguien, revisemos primero qué ocurrió, qué pruebas hay y qué aviso corresponde. También calculamos qué conceptos deben incluirse en el pago de salida."
       ],
       [
         "Si recibiste un citatorio de conciliación",
-        "La fecha de audiencia, la autoridad y la persona citada definen qué debe prepararse. Revisamos el citatorio completo, la representación de la empresa y los antecedentes del desacuerdo. También ayudamos a entender las propuestas y obligaciones que podrían formar parte de un acuerdo."
+        "Localiza la fecha de audiencia y el nombre de quien reclama. Con los recibos y la antigüedad podemos preparar una propuesta y revisar quién puede firmarla por la empresa."
       ],
       [
         "Cuando ya existe una demanda",
-        "Conserva la notificación y todos sus anexos. La respuesta se prepara a partir de lo reclamado, las constancias del expediente y los documentos de la relación laboral. La contratación debe precisar la etapa que se atenderá y el seguimiento incluido."
+        "Guarda la notificación completa. La fecha de entrega importa para calcular el plazo de respuesta. Revisamos cada pago reclamado junto con la nómina y los comprobantes."
       ]
     ],
     "situations": [
@@ -272,12 +304,28 @@ export const PRACTICE_PAGES = [
     ],
     "faqs": [
       [
-        "¿Esta asesoría es para trabajadores o para empleadores?",
-        "El servicio descrito en esta página está dirigido a empleadores y empresas. Al escribir, indica cuál es tu relación con el asunto para confirmar si podemos atenderlo."
+        "¿Quién puede ir a conciliación por la empresa?",
+        "El empleador puede acudir personalmente o mediante un representante con facultades suficientes para llegar a un acuerdo. Revisa la identificación y el documento que acredita esas facultades antes de la audiencia."
       ],
       [
-        "¿Qué hago si la audiencia es pronto?",
-        "Indica la fecha desde el primer contacto y conserva el citatorio completo. El equipo confirmará disponibilidad y cómo compartirlo por un canal privado. No conviene esperar a reunir un expediente perfecto para comunicar que existe una fecha próxima."
+        "¿El citatorio significa que ya me demandaron?",
+        "Un citatorio del Centro de Conciliación convoca a intentar un acuerdo. Una notificación de un tribunal laboral puede exigir una contestación. Revisa quién emitió el documento y la fecha indicada."
+      ],
+      [
+        "Un empleado dejó de venir. ¿Puedo tomarlo como renuncia?",
+        "La ausencia por sí sola no demuestra que renunció. Revisa las fechas, los permisos, las incapacidades y los mensajes antes de decidir cómo proceder."
+      ],
+      [
+        "¿Qué debo pagar si alguien renuncia?",
+        "Revisa el sueldo pendiente, el aguinaldo proporcional, las vacaciones y la prima vacacional que correspondan, además de comisiones u otras prestaciones devengadas. La antigüedad puede afectar otros conceptos."
+      ],
+      [
+        "¿Y si nunca firmamos un contrato de trabajo?",
+        "La falta de contrato escrito no elimina una relación laboral. Reúne recibos de nómina, registros de asistencia, altas y mensajes que ayuden a establecer la fecha de ingreso, el salario y las funciones."
+      ],
+      [
+        "Voy a comprar un negocio. ¿El personal empieza de cero?",
+        "Si se cumplen los requisitos de una sustitución patronal, las relaciones laborales continúan. Antes de fijar el precio, revisa qué bienes se transfieren, quién seguirá trabajando y qué prestaciones quedan pendientes."
       ]
     ],
     "guides": [
@@ -289,28 +337,28 @@ export const PRACTICE_PAGES = [
       "derecho-corporativo-zamora"
     ],
     "consultationTitle": "Si hay una audiencia o notificación, empieza por la fecha",
-    "consultationText": "Explícanos qué recibió la empresa y cuándo, o qué decisión laboral necesitas preparar. Con esos datos podremos indicar qué documentos hacen falta y acordar el alcance de la asesoría o representación antes de comenzar.",
+    "consultationText": "Indica si representas a la empresa como dueño, administrador o responsable de personal y cuándo es la audiencia, si ya hay una.",
     "linkLabel": "Relaciones laborales"
   },
   {
     "slug": "abogados-mercantiles-zamora",
     "title": "Abogados mercantiles en Zamora, Michoacán | CVIL",
     "h1": "Abogados mercantiles en Zamora, Michoacán",
-    "description": "Cobranza de pagarés, adeudos e incumplimientos comerciales en Zamora. CVIL evalúa documentos, negociación y litigio mercantil. Agenda una consulta.",
-    "subtitle": "Un adeudo o un contrato incumplido necesita algo más que insistir en el pago: hay que saber qué puedes reclamar y con qué documentos.",
-    "p1": "Atendemos a quienes necesitan cobrar una obligación comercial y a quienes deben responder una reclamación. El primer paso es reconstruir la operación: qué se acordó, qué se entregó, qué se pagó y qué sigue pendiente. A partir de esa información podemos plantear una negociación o la intervención en el procedimiento que corresponda.",
+    "description": "Cobro de pagarés y facturas vencidas en Zamora. Revisamos deudas comerciales, incumplimientos de proveedores y demandas mercantiles.",
+    "subtitle": "¿Entregaste el pedido y el cliente sigue sin pagarte?",
+    "p1": "Para reclamar el saldo, revisamos cómo se aprobó la compra, quién recibió la mercancía y qué pagos se hicieron. También defendemos a negocios que recibieron una demanda de cobro.",
     "sections": [
       [
         "Un pagaré o un adeudo sigue sin pagarse",
-        "Reunimos el documento que respalda la obligación, el vencimiento y el historial de abonos. También importa saber quién se obligó y qué comunicaciones existen sobre el pago. Estos elementos permiten estudiar la reclamación y los factores que pueden dificultar la recuperación."
+        "Si recibiste abonos, identifica cuándo entraron y a qué deuda se aplicaron. Con el pagaré y los comprobantes revisamos el saldo y el plazo para reclamar."
       ],
       [
         "Un cliente o proveedor incumplió",
-        "Contrastamos el contrato con las entregas, pagos y modificaciones que realmente ocurrieron. La atención puede centrarse en exigir cumplimiento, negociar una salida o responder lo que reclama la otra parte. Antes de definir una vía, necesitamos conocer la documentación y el objetivo del cliente."
+        "¿El proveedor cobró el anticipo y nunca entregó? Revisamos qué se comprometió a entregar y cuándo para valorar si conviene exigir la entrega o pedir la devolución."
       ],
       [
         "Ya te notificaron un juicio",
-        "La demanda y la fecha en que se recibió deben revisarse completas. Preparamos la intervención según las pretensiones, las pruebas y la etapa del expediente. Los embargos y otras medidas dependen de los requisitos del procedimiento y de la autoridad; no se obtienen automáticamente al presentar una demanda."
+        "Si te demandaron por una cantidad que ya pagaste, ubica las transferencias y los recibos. La referencia de cada pago puede ayudar a demostrar que corresponde a esa deuda."
       ]
     ],
     "situations": [
@@ -325,12 +373,28 @@ export const PRACTICE_PAGES = [
     ],
     "faqs": [
       [
-        "¿Se puede revisar un adeudo si no tengo pagaré?",
-        "Sí. Un contrato, comprobantes de entrega, facturas o comunicaciones pueden ser relevantes para entender la operación. Deben estudiarse en conjunto para determinar qué respaldan y qué vía podría corresponder; no tener pagaré no resuelve por sí solo esa pregunta."
+        "¿Puedo cobrar una factura si no tengo pagaré?",
+        "Es posible. La factura ayuda a identificar la venta. Para acreditar la entrega, busca el pedido, la remisión firmada, la guía de envío o los mensajes en que el cliente reconoce el saldo."
       ],
       [
-        "¿Cuánto cuesta y cuánto tarda recuperar el dinero?",
-        "La cotización depende de los documentos, el monto y el trabajo que se contrate. Los tiempos también cambian si hay negociación, juicio o dificultades para ejecutar lo resuelto. Después de conocer el asunto podremos explicar el alcance y los factores de costo, sin prometer una fecha de cobro."
+        "Solo tengo una foto del pagaré. ¿Sirve?",
+        "Sirve para una primera revisión. Si se firmó en papel, normalmente necesitas exhibir el original para ejercer el derecho que contiene. Si se perdió, hay que revisar las alternativas antes de demandar."
+      ],
+      [
+        "¿Cuánto tiempo tengo para cobrar un pagaré?",
+        "Por regla general, la acción directa contra quien suscribió el pagaré prescribe a los tres años del vencimiento. Si es pagadero a la vista o hubo actuaciones posteriores, revisa las fechas antes de darlo por perdido."
+      ],
+      [
+        "¿Me conviene aceptar abonos?",
+        "Antes de aceptar un calendario, deja claro el saldo, las fechas y qué ocurrirá si vuelve a incumplir. Revisa cualquier documento que diga que la deuda quedó liquidada."
+      ],
+      [
+        "¿Me pueden cobrar a mí una deuda de la empresa?",
+        "Revisa si firmaste solo como representante o también como aval u obligado solidario. La respuesta depende del documento, del tipo de sociedad y de cómo asumiste la obligación."
+      ],
+      [
+        "¿Qué hago si ya llegó el actuario a mi negocio?",
+        "Conserva todo lo que te entregaron y anota la fecha. Si hay un requerimiento de pago o embargo, pide una revisión inmediata para identificar el plazo de defensa."
       ]
     ],
     "guides": [
@@ -342,28 +406,28 @@ export const PRACTICE_PAGES = [
       "abogados-corporativos-zamora"
     ],
     "consultationTitle": "Aclaremos qué se debe y qué lo respalda",
-    "consultationText": "Dinos si buscas cobrar o responder una reclamación, cuál es el saldo discutido y si recibiste alguna notificación. Conserva originales y comprobantes; acordaremos qué revisar y el trabajo que puede asumir el despacho.",
+    "consultationText": "Dinos cuánto queda pendiente, cuándo venció el pago y si tienes un pagaré, una factura o un documento del juzgado.",
     "linkLabel": "Cobros y conflictos comerciales"
   },
   {
     "slug": "abogados-penalistas-zamora",
     "title": "Abogados penalistas en Zamora, Michoacán | CVIL",
     "h1": "Abogados penalistas en Zamora, Michoacán",
-    "description": "Abogado penalista en Zamora, Michoacán. Defensa en investigaciones, audiencias iniciales, juicios orales, delitos patrimoniales y asesoría a víctimas en CVIL.",
-    "subtitle": "Cuando una investigación o una acusación penal toca tu libertad, tu familia o tu patrimonio, necesitas claridad desde las primeras horas.",
-    "p1": "El área penal de CVIL en Zamora atiende tanto a personas y empresas que enfrentan una acusación o un citatorio, como a quienes sufrieron un daño en su patrimonio y buscan representación como víctimas. Revisamos quién interviene, qué existe realmente en el expediente ante la autoridad y qué paso conviene dar antes de comparecer.",
+    "description": "Abogados penalistas en Zamora para detenidos, personas citadas por la Fiscalía y víctimas. Defensa penal y atención de denuncias por fraude o abuso de confianza.",
+    "subtitle": "¿Detuvieron a un familiar, te citó la Fiscalía o necesitas denunciar lo que pasó?",
+    "p1": "Si hay una detención, llama con el lugar y la hora aproximada. Si tienes un citatorio, revisamos en qué calidad te llaman y qué derechos tienes antes de comparecer.",
     "sections": [
       [
         "Citatorios e investigaciones ante la Fiscalía",
-        "Antes de acudir a declarar o entregar papeles sin respaldo, revisamos el citatorio completo, en qué calidad te requieren y qué hechos investiga la autoridad. Tener claro qué existe en el expediente evita compromisos innecesarios y permite preparar una defensa ordenada desde el inicio."
+        "Antes de acudir, identifica quién te cita y para qué. Podemos acompañarte si necesitas defensa o si vas a presentar información como víctima."
       ],
       [
         "Defensa y juicios orales",
-        "Representamos al cliente ante juzgados y tribunales estatales y federales desde el control de una detención y las primeras audiencias hasta la etapa de juicio oral, buscando que lleve el proceso en libertad cuando la ley lo permite, presentando pruebas de descargo y promoviendo recursos o juicios de amparo frente a decisiones injustas."
+        "Si ya hay audiencia, dinos qué se va a discutir y cuándo. Revisamos las pruebas y te explicamos qué puede decidir el juez ese día."
       ],
       [
         "Delitos patrimoniales y conflictos de negocio",
-        "No todo incumplimiento de contrato o deuda pendiente es delito, pero ciertos fraudes, abusos de confianza o retenciones indebidas sí escalan al ámbito penal. Separamos los hechos que corresponden al área mercantil de aquellos que requieren defensa o denuncia penal para proteger tanto tu libertad como los bienes de tu empresa."
+        "Ante un faltante o una posible estafa, ordenamos los movimientos de dinero, las autorizaciones y los mensajes para saber si existen elementos para denunciar."
       ]
     ],
     "situations": [
@@ -379,16 +443,28 @@ export const PRACTICE_PAGES = [
     ],
     "faqs": [
       [
-        "¿Conviene presentarse ante la Fiscalía sin revisar antes el citatorio?",
-        "No es recomendable acudir sin saber en qué calidad te llaman y qué hechos se revisan. Una lectura previa del documento y una consulta con tu abogado permiten acudir preparado o solicitar acceso formal al expediente antes de rendir cualquier declaración."
+        "¿Qué hago si detuvieron a un familiar en Zamora?",
+        "Anota dónde y cuándo ocurrió y, si lo sabes, qué autoridad intervino. Llama a un abogado para localizar a tu familiar y pedir que pueda hablar en privado con su defensa."
       ],
       [
-        "¿Pueden ayudar si la persona acaba de ser detenida o ya hay audiencias programadas?",
-        "Indica de inmediato el lugar, la autoridad y la hora de la audiencia o detención. Confirmaremos disponibilidad para revisar la situación de forma urgente y explicar los pasos que corresponden en las primeras horas."
+        "¿Un citatorio de la Fiscalía significa que me acusan de un delito?",
+        "No necesariamente. Pueden citarte como testigo, víctima o persona investigada. Revisa el motivo, la autoridad y la fecha. Si el documento no lo aclara, pide orientación antes de acudir."
       ],
       [
-        "¿Atienden solo a quienes enfrentan una acusación o también a personas afectadas?",
-        "Atendemos ambas posturas según el caso. Además de la defensa en procedimientos penales y juicios orales, representamos a personas y empresas afectadas que buscan denunciar un delito patrimonial y exigir la reparación del daño."
+        "¿Tengo que declarar si me señalan como responsable?",
+        "Como persona imputada tienes derecho a guardar silencio y a hablar con tu defensor. Guarda la citación y revisa con él cómo atenderla. Guardar silencio no equivale a ignorar la cita."
+      ],
+      [
+        "Mi cliente no pagó. ¿Eso ya es fraude?",
+        "El impago por sí solo no demuestra fraude. Importa si hubo un engaño que te llevó a entregar dinero o mercancía. Revisamos qué te dijeron antes de la entrega y qué puedes probar."
+      ],
+      [
+        "¿Qué llevo si quiero denunciar un faltante en mi empresa?",
+        "Conserva los registros originales de inventario, movimientos bancarios y autorizaciones. Distingue lo que verificaste de lo que todavía sospechas y evita difundir acusaciones."
+      ],
+      [
+        "¿Pueden acompañarme como víctima aunque ya denuncié?",
+        "Sí. Podemos revisar el avance de la denuncia, identificar información pendiente y ayudarte a documentar los daños para solicitar su reparación."
       ]
     ],
     "guides": [
@@ -400,7 +476,7 @@ export const PRACTICE_PAGES = [
       "abogados-mercantiles-zamora"
     ],
     "consultationTitle": "Actúa con rapidez si hay una citación o fecha próxima",
-    "consultationText": "Indica al escribir la autoridad, el tipo de notificación y si existe audiencia o detención reciente. Revisaremos la urgencia y la vía privada para atender el caso con absoluta reserva antes de acordar cualquier representación.",
+    "consultationText": "Para solicitar apoyo, basta con indicar la autoridad, la ciudad y la fecha de la cita o detención. Reserva los detalles del caso para hablar con el abogado.",
     "linkLabel": "Asuntos penales"
   }
 ];
@@ -488,7 +564,7 @@ const LOCAL_AREA_SERVED = [
   { '@type': 'AdministrativeArea', name: 'Michoacán' },
   { '@type': 'Country', name: 'México' },
 ];
-export function getStructuredData(pathname) {
+export function getStructuredData(pathname, translate = value => value) {
   const page = getPageMeta(pathname);
   const url = SITE.url + (page.path === '/' ? '/' : page.path);
   const organizationId = `${SITE.url}/#organization`;
@@ -534,6 +610,16 @@ export function getStructuredData(pathname) {
       mainEntityOfPage: { '@id': `${url}#webpage` }, author: { '@id': organizationId }, publisher: { '@id': organizationId }, inLanguage: page.lang, image: SITE.url + page.image, datePublished: page.datePublished, dateModified: page.dateModified });
   }
   if (page.type === 'practice') {
+    const practice = PRACTICE_PAGES.find(item => page.sourcePath === '/' + item.slug);
+    const local = value => page.lang === 'en' ? translate(value) : value;
+    webPage.mainEntity = { '@id': url + '#service' };
+    graph.push({
+      '@type': 'FAQPage', '@id': url + '#preguntas', inLanguage: page.lang,
+      isPartOf: { '@id': webPage['@id'] }, about: { '@id': url + '#service' },
+      mainEntity: practice.faqs.map(([q, a]) => ({
+        '@type': 'Question', name: local(q), acceptedAnswer: { '@type': 'Answer', text: local(a) }
+      }))
+    });
     graph.push({ '@type': 'Service', '@id': `${url}#service`, name: page.h1, description: page.description, url,
       provider: { '@id': organizationId }, areaServed: LOCAL_AREA_SERVED });
   }

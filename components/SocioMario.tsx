@@ -80,7 +80,7 @@ const SocioMario: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                 <li>Recursos de apelación</li>
                                 <li>Juicio de amparo y control constitucional</li>
                                 <li>Ejecución de sanciones penales</li>
-                                <li>Medidas cautelares</li>
+                                <li>Restricciones durante el proceso</li>
                                 <li>Procedimientos abreviados</li>
                                 <li>Suspensión condicional del proceso</li>
                                 <li>Asesoría jurídica para víctimas</li>
@@ -100,7 +100,7 @@ const SocioMario: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Audiencias iniciales</li>
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Control de detención</li>
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Vinculación a proceso</li>
-                                    <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Debate de medidas cautelares</li>
+                                    <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Defensa ante una solicitud de prisión preventiva</li>
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Investigación complementaria</li>
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Etapa intermedia</li>
                                     <li className="flex items-center"><span className="w-1.5 h-1.5 bg-gold rounded-full mr-3 shrink-0"></span>Juicios orales</li>
@@ -136,7 +136,7 @@ const SocioMario: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                 <li>Asesoría y acompañamiento a víctimas</li>
                                 <li>Impugnación de resoluciones</li>
                                 <li>Juicios de Amparo</li>
-                                <li>Revisión de medidas cautelares</li>
+                                <li>Revisión de las restricciones impuestas por el juez</li>
                                 <li>Asesoría sobre suspensión condicional del proceso</li>
                                 <li>Asesoría sobre procedimientos abreviados</li>
                                 <li>Atención de la ejecución de sentencias</li>
