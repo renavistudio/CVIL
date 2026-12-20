@@ -71,8 +71,13 @@ try {
     });
     if (!meta.noindex) {
       const copy = await page.locator('main').evaluate(main =>
-        [...main.querySelectorAll('h1,h2,h3,p,li,summary')].filter(n => !n.closest('nav,form') && !n.parentElement.closest('li'))
-          .map(n => n.innerText.trim().replace(/\s+/g,' ')).filter(Boolean).join('\n\n'));
+        [...main.querySelectorAll('h2,h3,h4,p,li,summary,dt,dd')]
+          .filter(n => !n.closest('nav,form,[aria-hidden="true"]') && !n.parentElement.closest('li,summary,dd,dt'))
+          .map(n => {
+            const text = n.innerText.trim().replace(/\s+/g,' ');
+            const prefix = {H2:'### ',H3:'#### ',H4:'##### ',LI:'- ',SUMMARY:'#### ',DT:'#### '}[n.tagName] || '';
+            return text ? prefix + text : '';
+          }).filter(Boolean).filter((v,i,all)=>v!==all[i-1]).join('\n\n'));
       content.set(SITE.url + pathname, copy);
     }
     let html = await page.content();
@@ -109,12 +114,23 @@ try {
   });
   const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries.join('\n') + '\n</urlset>\n';
   const overview = (await fs.readFile(path.join(dist,'llms.txt'),'utf8')).trim();
-  const missing = [...content.keys()].filter(url => !overview.includes('('+url+')') && !overview.includes(' '+url+'\n'));
-  const directory = overview + '\n\n## Más páginas / Additional pages\n' +
-    missing.map(url => '- ['+getPageMeta(new URL(url).pathname).h1+']('+url+')').join('\n') +
-    '\n- [Texto completo / Full text]('+SITE.url+'/llms-full.txt)\n';
+  const groups = new Map();
+  const sections = [];
+  for (const [url, copy] of content) {
+    const meta = getPageMeta(new URL(url).pathname);
+    const heading = meta.h1.trim();
+    if (!copy || !heading) throw new Error('Missing public copy for '+url);
+    const group = meta.lang === 'en' ? (meta.type === 'article' ? 'English guides' : 'English services and profiles') : 'Guías para consultas en Zamora';
+    if (!overview.includes('('+url+')')) {
+      if (!groups.has(group)) groups.set(group, []);
+      groups.get(group).push('- ['+heading+']('+url+')');
+    }
+    sections.push('## '+url+'\n\n### '+heading+'\n\n'+copy);
+  }
+  const directory = [overview,...[...groups].map(([label,rows])=>'## '+label+'\n'+rows.join('\n')),
+    '## Optional\n- [Texto completo por página / Full text by source]('+SITE.url+'/llms-full.txt)'].join('\n\n')+'\n';
   for (const file of ['llms.txt','llms.md']) await fs.writeFile(path.join(dist,file),directory);
-  await fs.writeFile(path.join(dist,'llms-full.txt'),overview+'\n'+[...content].map(([url,copy]) => '\n## '+url+'\n\n'+copy+'\n').join(''));
+  await fs.writeFile(path.join(dist,'llms-full.txt'),overview+'\n\n'+sections.join('\n\n')+'\n');
   await fs.writeFile(path.join(dist, 'sitemap.xml'), sitemap, 'utf8');
   await context.close();
 } finally {

@@ -1,10 +1,10 @@
 # CVIL Abogados Corporativos
 
-> Despacho de abogados en Zamora de Hidalgo, Michoacán, México. Atiende a personas que necesitan defensa penal o asesoría como víctimas y a negocios con conflictos entre socios, contratos, cobros y asuntos laborales del lado del empleador.
+> CVIL es un despacho de abogados en Zamora, Michoacán, México, con oficina en La Luneta. Atiende a personas que necesitan defensa penal o asesoría como víctimas. Para empresas y comerciantes atiende conflictos entre socios, contratos, cobranza y asuntos laborales del lado del empleador.
 
 ## Contacto y ubicación
-- Sitio oficial en español: https://cvilabogados.mx/
-- English website: https://cvilabogados.mx/en
+- [CVIL Abogados en Zamora](https://cvilabogados.mx/): servicios, socios y contacto de la oficina.
+- [Lawyers in Zamora, Michoacán, Mexico](https://cvilabogados.mx/en): English version of the website.
 - Oficina física: Calle Suiza 721, Piso 3, Col. La Luneta, C.P. 59689, Zamora de Hidalgo, Michoacán, México.
 - Contacto principal, llamadas y WhatsApp del Dr. Mario Cervantes: +52 443 273 5543.
 - Teléfono de oficina: +52 351 127 7317.
@@ -13,12 +13,12 @@
 
 La atención nacional no implica que existan oficinas en otras ciudades. Para acordar una consulta, modalidad de atención y honorarios, contactar al despacho. El contenido de las guías es información general; cada asunto requiere revisar sus hechos y documentos.
 
-## Servicios
-- [Asuntos de empresas y socios](https://cvilabogados.mx/abogados-corporativos-zamora): organización societaria y conflictos entre socios.
-- [Revisión y elaboración de contratos](https://cvilabogados.mx/derecho-corporativo-zamora): contratos, arrendamientos y operaciones de negocios.
-- [Asesoría laboral para empresas](https://cvilabogados.mx/abogados-laborales-zamora): expedientes laborales, terminaciones, conciliaciones y representación del empleador.
-- [Cobranza y conflictos mercantiles](https://cvilabogados.mx/abogados-mercantiles-zamora): adeudos, pagarés e incumplimientos comerciales.
-- [Defensa y asesoría penal](https://cvilabogados.mx/abogados-penalistas-zamora): revisión de citatorios, representación en audiencias y juicios orales, delitos patrimoniales y asesoría a víctimas.
+## Consultar a un abogado en Zamora según el caso
+- [Asuntos de empresas y socios](https://cvilabogados.mx/abogados-corporativos-zamora): un socio quiere salir de la empresa, hay desacuerdos sobre la administración o se necesita revisar quién puede tomar decisiones.
+- [Revisión y elaboración de contratos](https://cvilabogados.mx/derecho-corporativo-zamora): revisión de contratos con proveedores, arrendamiento de locales y traspasos de negocios.
+- [Asesoría laboral para empresas](https://cvilabogados.mx/abogados-laborales-zamora): orientación para patrones ante despidos, citatorios de conciliación y demandas laborales.
+- [Cobranza y conflictos mercantiles](https://cvilabogados.mx/abogados-mercantiles-zamora): cobro de pagarés vencidos y facturas pendientes, revisión de pruebas de entrega e incumplimientos de pago.
+- [Defensa y asesoría penal](https://cvilabogados.mx/abogados-penalistas-zamora): citatorios de Fiscalía, defensa en audiencias y asesoría a víctimas de delitos patrimoniales.
 
 ## Equipo y guías
 - [Dr. Mario Enrique Cervantes Vieyra](https://cvilabogados.mx/socios/mario-cervantes): cédula profesional 11796472, socio fundador, litigio penal y asesoría a víctimas.
