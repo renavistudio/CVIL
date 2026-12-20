@@ -494,7 +494,7 @@ export const PAGE_META = {
   '/': {
     type: 'home', title: 'Abogados en Zamora Michoacán | CVIL Abogados',
     h1: 'Abogados en Zamora Michoacán',
-    description: 'Abogados en Zamora, Michoacán. En CVIL atendemos asuntos penales, corporativos y laborales. Agenda una consulta en nuestra oficina de La Luneta.',
+    description: '¿Buscas abogado en Zamora? Defensa penal, cobro de deudas, contratos y asesoría laboral para empresas. Suiza 721, piso 3, La Luneta, Michoacán.',
   },
   '/blog': {
     type: 'blog', title: 'Guías legales para empresas en Zamora | CVIL Abogados',
@@ -570,10 +570,15 @@ export function getStructuredData(pathname, translate = value => value) {
   const organizationId = `${SITE.url}/#organization`;
   const organization = {
     '@type': 'LegalService', '@id': organizationId, name: SITE.name, url: SITE.url + '/',
-    alternateName: ['CVIL Abogados', 'CVIL Abogados Corporativos', 'Firma CVIL Zamora'],
-    knowsAbout: ['Derecho penal', 'Derecho corporativo', 'Derecho laboral'],
-    telephone: SITE.phones, email: 'contacto@cvilabogados.mx',
-    description: 'Despacho de derecho penal, corporativo y laboral. Oficina en Zamora, Michoacán, y atención de asuntos en todo México.',
+    alternateName: ['CVIL Abogados', 'CVIL Alianza Estratégica en Derecho'],
+    knowsAbout: ['Derecho penal', 'Derecho corporativo', 'Derecho laboral para empleadores', 'Cobranza mercantil', 'Contratos comerciales'],
+    telephone: SITE.phones[0],
+    contactPoint: [
+      { '@type': 'ContactPoint', contactType: 'consultas y WhatsApp', telephone: SITE.phones[0] },
+      { '@type': 'ContactPoint', contactType: 'oficina', telephone: SITE.phones[1] },
+    ],
+    email: 'contacto@cvilabogados.mx',
+    description: 'Abogados en Zamora, Michoacán. Defensa penal y atención a víctimas, conflictos entre socios, contratos, cobranza y representación laboral de empleadores.',
     logo: `${SITE.url}/images/CVIL%20Logo.webp`, image: `${SITE.url}/images/socios-cvil.jpg`,
     address: { '@type': 'PostalAddress', streetAddress: 'Calle Suiza 721, Piso 3, Col. La Luneta', addressLocality: 'Zamora de Hidalgo', addressRegion: 'Michoacán', postalCode: '59689', addressCountry: 'MX' },
     geo: { '@type': 'GeoCoordinates', latitude: 19.9757124, longitude: -102.289546 },
@@ -586,6 +591,14 @@ export function getStructuredData(pathname, translate = value => value) {
     '@type': webPageType, '@id': `${url}#webpage`, url, name: page.title,
     description: page.description, inLanguage: page.lang, isPartOf: { '@id': `${SITE.url}/#website` }, about: { '@id': organizationId },
   };
+  if (page.type === 'home') {
+    webPage.mainEntity = { '@id': organizationId };
+    organization.founder = ['mario-cervantes','alejandro-arriaga'].map(slug => {
+      const profile = '/socios/' + slug;
+      const person = PARTNER_PROFILES[PAGE_META[profile].profile];
+      return { '@type': 'Person', '@id': SITE.url + profile + '#person', name: person.name, url: SITE.url + profile };
+    });
+  }
   const graph = [organization, {
     '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: SITE.url + '/', name: SITE.name, inLanguage: ['es-MX', 'en'], publisher: { '@id': organizationId },
   }, webPage];
