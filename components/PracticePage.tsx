@@ -35,13 +35,19 @@ export default function PracticePage({ slug }: { slug: string }) {
               <a href="/" className="underline">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">{practice.linkLabel}</span>
             </nav>
             <div className="max-w-3xl mt-8 mb-12">
-              <p className="text-xs uppercase tracking-widest text-gold font-semibold mb-3">CVIL Abogados</p>
+              <p className="text-xs uppercase tracking-widest text-gold-ink font-semibold mb-3">CVIL Abogados</p>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold tracking-tight mb-6">{practice.h1}</h1>
               <p className="text-lg md:text-xl text-charcoal mb-6">{practice.subtitle}</p>
               <p className="text-base text-charcoal leading-relaxed mb-8">{practice.p1}</p>
               <div className="flex flex-wrap gap-4">
-                <a href={consultLink(slug)} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold text-white text-xs font-bold uppercase tracking-widest rounded-sm">{contactLabels[slug] ?? 'Consultar mi asunto'}</a>
+                {slug === 'abogados-penalistas-zamora' ? <>
+                  <a href="tel:+524432735543" className="px-6 py-4 bg-gold-ink text-white text-sm font-bold rounded-sm">Llamar al abogado · 443 273 5543</a>
+                  <a href={consultLink('citatorio')} target="_blank" rel="noopener noreferrer" className="px-6 py-4 border border-obsidian text-sm font-semibold rounded-sm">Recibí un citatorio</a>
+                  <a href={consultLink(slug)} target="_blank" rel="noopener noreferrer" className="py-4 text-sm underline">Otra consulta por WhatsApp</a>
+                </> : <>
+                <a href={consultLink(slug)} target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-gold-ink text-white text-xs font-bold uppercase tracking-widest rounded-sm">{contactLabels[slug] ?? 'Consultar mi asunto'}</a>
                 <a href="tel:+524432735543" className="px-8 py-4 border border-obsidian text-xs font-bold uppercase tracking-widest rounded-sm">Llamar: 443 273 5543</a>
+                </>}
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

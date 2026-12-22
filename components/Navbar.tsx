@@ -1,3 +1,4 @@
+import { pageContact } from '../consultLink';
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown, Globe2, Menu, X } from 'lucide-react';
 import Logo from './Logo';
@@ -18,10 +19,7 @@ const Navbar: React.FC<NavbarProps> = ({ onOpenBlog }) => {
   const homeHref = english ? '/en' : '/';
   const spanishHref = page.sourcePath;
   const englishHref = '/en' + (page.sourcePath === '/' ? '' : page.sourcePath);
-  const contactMessage = english
-    ? 'Hello, I would like to schedule a legal consultation with CVIL.'
-    : 'Hola, buen día. Vi su página web y me interesa agendar una reunión de valoración legal.';
-  const contactHref = 'https://wa.me/524432735543?text=' + encodeURIComponent(contactMessage);
+  const contactHref = pageContact(window.location.pathname);
   const navLinks = [
     { label: english ? 'Services' : 'Servicios', href: homeHref + '#services' },
     { label: english ? 'Cases' : 'Casos', href: homeHref + '#cases' },

@@ -16,7 +16,7 @@ const Hero: React.FC = () => {
           <div className="lg:order-1">
             <p className="text-[10px] lg:text-xs uppercase tracking-[0.22em] text-gold-ink font-semibold mb-3">Oficina en Zamora · Atención en todo México</p>
             <h1 className="text-[2.45rem] leading-[1.06] sm:text-5xl lg:text-[4.6rem] lg:leading-[1.02] font-serif font-medium tracking-tight mb-4 text-obsidian">Abogados en Zamora Michoacán</h1>
-            <p className="text-2xl sm:text-3xl lg:text-[2.25rem] leading-tight font-serif font-normal tracking-tight text-charcoal/75 mb-5 lg:mb-7">Hablemos de <span className="italic text-stone-ink font-light">tu asunto.</span></p>
+            <p className="text-2xl sm:text-3xl lg:text-[2.25rem] leading-tight font-serif font-normal tracking-tight text-charcoal/75 mb-5 lg:mb-7">Defensa penal y <span className="italic text-stone-ink font-light">asesoría a empresas</span></p>
             <p className="text-base lg:text-xl text-charcoal leading-relaxed max-w-2xl">¿Te llegó un citatorio, un cliente dejó de pagarte o tienes un desacuerdo con tu socio? Cuéntanos qué pasó y si tienes una fecha límite.</p>
             <div className="mt-6 flex flex-wrap gap-4 items-center">
               <a href={consultLink("home")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-4 bg-gold text-obsidian hover:text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-obsidian transition-colors shadow-lg w-full sm:w-auto">Consultar por WhatsApp<ArrowRight className="w-4 h-4" /></a>

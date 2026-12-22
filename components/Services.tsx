@@ -264,7 +264,7 @@ const Services: React.FC = () => {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         onClick={() => setSelected(null)}
-                                        className="mt-8 w-full flex items-center justify-center bg-gold text-white text-xs font-bold uppercase tracking-widest py-4 hover:bg-white hover:text-obsidian transition-colors duration-300"
+                                        className="mt-8 w-full flex items-center justify-center bg-gold-ink text-white text-xs font-bold uppercase tracking-widest py-4 hover:bg-white hover:text-obsidian transition-colors duration-300"
                                     >
                                         Consultar este asunto
                                     </a>

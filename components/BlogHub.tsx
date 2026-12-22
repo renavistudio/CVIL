@@ -1,3 +1,4 @@
+import { pageContact } from '../consultLink';
 import React, { useState } from 'react';
 import { ArrowLeft, MessageSquare, Phone, ArrowRight } from 'lucide-react';
 import { BLOG_ARTICLES, PRACTICE_PAGES } from '../data/site.js';
@@ -338,7 +339,7 @@ export default function BlogHub({ initialSlug }: BlogProps) {
         {currentArticle ? (
           <article className="max-w-3xl mx-auto">
             <nav aria-label="Ruta de navegación" className="flex flex-wrap gap-2 text-sm mb-6"><a href="/" className="underline">Inicio</a><span aria-hidden="true">/</span><a href="/blog" className="underline">Guías legales</a><span aria-hidden="true">/</span><span aria-current="page">{currentArticle.title}</span></nav>
-            <p className="text-xs font-bold uppercase tracking-widest text-gold mb-4">{currentArticle.category}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-gold-ink mb-4">{currentArticle.category}</p>
             <h1 className="text-3xl md:text-5xl font-serif font-medium leading-tight mb-5">{currentArticle.title}</h1>
             <p className="text-lg text-charcoal mb-5">{currentArticle.intro}</p>
             <p className="text-sm text-stone mb-8">Por <a href="/#partners" className="underline">CVIL Abogados</a> · Actualizado el <time dateTime={currentArticle.dateModified}>{formatArticleDate(currentArticle.dateModified)}</time></p>
@@ -352,7 +353,7 @@ export default function BlogHub({ initialSlug }: BlogProps) {
               <h2 className="text-2xl font-serif mb-4">{currentArticle.ctaTitle}</h2>
               <p className="text-gray-300 text-sm mb-6">{currentArticle.ctaText}</p>
               {practice && <a href={`/${practice.slug}`} className="block underline text-white mb-6">{currentArticle.serviceLabel}</a>}
-              <a href={`https://wa.me/524432735543?text=${encodeURIComponent(`Hola, quiero agendar una consulta sobre este asunto: ${currentArticle.title}`)}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-6 py-3 bg-gold text-white text-sm rounded-sm"><MessageSquare className="w-4 h-4" />Preparar mi consulta por WhatsApp</a>
+              <a href={pageContact(window.location.pathname)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-6 py-3 bg-gold-ink text-white text-sm rounded-sm"><MessageSquare className="w-4 h-4" />Preparar mi consulta por WhatsApp</a>
             </section>
             <nav aria-label="Guías relacionadas" className="mt-10 space-y-3">
               {relatedPosts.length > 0 && <h2 className="text-xl font-serif">También puede servirte</h2>}
@@ -361,15 +362,15 @@ export default function BlogHub({ initialSlug }: BlogProps) {
           </article>
         ) : (
           <>
-            <h1 className="text-4xl lg:text-5xl font-serif font-medium mb-5">Soluciones legales para dueños de negocio y empresas</h1>
-            <p className="text-charcoal max-w-3xl mb-10">Aquí puedes revisar qué documentos reunir, qué decisiones requieren atención y cuándo conviene pedir asesoría. Las guías laborales están dirigidas a empresas y empleadores. La oficina de CVIL está en Zamora y atendemos asuntos en todo México.</p>
+            <h1 className="text-4xl lg:text-5xl font-serif font-medium mb-5">Guías para empresas y asuntos penales</h1>
+            <p className="text-charcoal max-w-3xl mb-10">¿Te citó la Fiscalía, te deben dinero o tienes un problema con tu socio? Elige tu situación para ver qué puedes hacer y qué llevar a consulta. Las guías laborales son para empleadores.</p>
             <div className="flex flex-wrap gap-2 mb-10" aria-label="Filtrar guías">
               {categories.map((category) => <button key={category} onClick={() => setActiveCategory(category)} aria-pressed={activeCategory === category} className={`px-4 py-2 text-xs rounded-sm ${activeCategory === category ? 'bg-obsidian text-white' : 'bg-gray-100 text-charcoal'}`}>{category}</button>)}
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredPosts.map((post, index) => <a key={post.slug} href={`/blog/${post.slug}`} className="group flex flex-col border border-gray-200 hover:border-gold rounded-sm overflow-hidden shadow-sm">
                 <img src={post.imageUrl} width="400" height="225" alt={post.imageAlt} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority={index === 0 ? 'high' : 'low'} decoding="async" className="w-full h-48 object-cover" />
-                <div className="p-6 flex-1"><p className="text-xs text-gold mb-3">{post.category}</p><h2 className="text-xl font-serif mb-4">{post.title}</h2><p className="text-sm text-charcoal mb-5">{post.excerpt}</p><span className="inline-flex items-center gap-2 text-sm">Consulta la guía<ArrowRight className="w-4 h-4" /></span></div>
+                <div className="p-6 flex-1"><p className="text-xs text-gold-ink mb-3">{post.category}</p><h2 className="text-xl font-serif mb-4">{post.title}</h2><p className="text-sm text-charcoal mb-5">{post.excerpt}</p><span className="inline-flex items-center gap-2 text-sm">Consulta la guía<ArrowRight className="w-4 h-4" /></span></div>
               </a>)}
             </div>
           </>

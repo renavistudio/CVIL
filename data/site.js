@@ -497,9 +497,9 @@ export const PAGE_META = {
     description: '¿Buscas abogado en Zamora? Defensa penal, cobro de deudas, contratos y asesoría laboral para empresas. Suiza 721, piso 3, La Luneta, Michoacán.',
   },
   '/blog': {
-    type: 'blog', title: 'Guías legales para empresas en Zamora | CVIL Abogados',
-    h1: 'Soluciones legales para dueños de negocio y empresas',
-    description: 'Guías de CVIL sobre conflictos entre socios, pagarés, relaciones laborales y contratos de negocios en Zamora, Michoacán.',
+    type: 'blog', title: 'Guías de derecho penal y empresarial en Zamora | CVIL',
+    h1: 'Guías para empresas y asuntos penales',
+    description: 'Qué hacer si te cita la Fiscalía, detienen a un familiar o tienes un conflicto con un socio. Guías sobre defensa penal, contratos, cobranza y empleo en Zamora.',
   },
   '/socios/mario-cervantes': {
     type: 'profile', profile: 'mario', title: 'Mario Enrique Cervantes Vieyra | CVIL Abogados',
