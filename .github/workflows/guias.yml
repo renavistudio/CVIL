@@ -1,0 +1,47 @@
+name: Publicar guías de CVIL
+on:
+  schedule:
+    - cron: '17 15 * * 3,4'
+  workflow_dispatch:
+concurrency:
+  group: publicar-guias
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: cola
+        run: |
+          node scripts/publicar.mjs
+          if ! git diff --quiet -- data/site.js; then echo 'due=yes' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.cola.outputs.due == 'yes'
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium --only-shell
+          npm run check
+          npm run build
+          npm run verify
+      - if: steps.cola.outputs.due == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/site.js data/en-meta.json data/en-translations.json components/BlogHub.tsx
+          git commit -m "Publicar guía penal de CVIL según el calendario editorial"
+          git push origin HEAD:main
+      - if: steps.cola.outputs.due == 'yes'
+        run: |
+          slug=$(node --input-type=module -e "import {BLOG_ARTICLES} from './data/site.js';console.log(BLOG_ARTICLES[0].slug)")
+          for attempt in {1..20}; do
+            if curl -fsSL --max-time 15 https://cvilabogados.mx/sitemap.xml | grep -Fq "/blog/$slug</loc>" && curl -fsSL --max-time 15 "https://cvilabogados.mx/blog/$slug" -o /tmp/guia.html && grep -q 'BlogPosting' /tmp/guia.html; then exit 0; fi
+            sleep 25
+          done
+          echo "::error::Revisar el despliegue en Vercel. La guía ya está en main."
+          exit 1
